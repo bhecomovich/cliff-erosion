@@ -7,10 +7,10 @@ const config = {
 
   future: {},
 
-  url: 'https://kennyofthesmith.github.io',
-  baseUrl: '/student_template/',
-  organizationName: 'kennyofthesmith',
-  projectName: 'student_template',
+  url: 'https://bhecomovich.github.io',
+  baseUrl: '/cliff-erosion/',
+  organizationName: 'bhecomovich',
+  projectName: 'cliff-erosion',
   trailingSlash: false,
   onBrokenLinks: 'throw',
 
