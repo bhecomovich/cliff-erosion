@@ -27,10 +27,10 @@ export default function Home() {
         </Link>
  
         <div className="byline">
-          <span>**Arul Goel**<br/>UC Santa Barbara</span>
-          <span>**Brian Hecomovich**<br/>UC Santa Barbara</span>
-          <span>**Kayla Spalding**<br/>UC Santa Barbara</span>
-          <span>**Maxwell Wilde**<br/>UC Santa Barbara</span>
+          <span><strong>Arul Goel</strong><br/>UC Santa Barbara</span>
+          <span><strong>Brian Hecomovich</strong><br/>UC Santa Barbara</span>
+          <span><strong>Kayla Spalding</strong><br/>UC Santa Barbara</span>
+          <span><strong>Maxwell Wilde</strong><br/>UC Santa Barbara</span>
         </div><br />
         <Admonition type="note" title="Key Takeaways">
           <ul>
