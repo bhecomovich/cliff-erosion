@@ -1,17 +1,18 @@
 ---
 id: zombie
-title: Zombie White Paper
+title: Cliff Erosion White Paper
 hide_title: true
 hide_table_of_contents: true
-description: "A white paper urging local government to prepare Isla Vista for a zombie outbreak, with a four-step plan, a cost analysis, and student survey results."
+description: "A white paper outlining the problem with cliff erosion and an analysis of the possible solutions to determine the best course of action."
 ---
 
-# Defending our Home: Preparing Isla Vista for the Incoming Zombie Hordes
+# Reducing Bluff Erosion Risk Along Del Playa Drive
 
 <div className="byline">
-  <span>**Kenneth Smith**<br/>UC Santa Barbara</span>
-  <span>**J. M. Forester**<br/>Zombie Biology Institute</span>
-  <span>**Jim McHiggleteeth**<br/>Zombie Biology Institute</span>
+  <span>**Arul Goel**<br/>UC Santa Barbara</span>
+  <span>**Brian Hecomovich**<br/>UC Santa Barbara</span>
+  <span>**Kayla Spalding**<br/>UC Santa Barbara</span>
+  <span>**Maxwell Wilde**<br/>UC Santa Barbara</span>
 </div>
 
 ## 1. Executive Summary {#executive}
