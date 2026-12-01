@@ -8,8 +8,8 @@ import Admonition from '@theme/Admonition';
 const PAPER_URL = '/paper/zombie';
  
 const takeaways = [
-  '<strong>Del Playa’s bluffs face erosion risks.</strong> Waves and rainwater weaken the bluff, and El Niño conditions increase the severity of the problem.',
-  '**Immediate action should focus on drainage and public safety.** Improving drainage, implementing drainage reviews, educating residents, and creating plans can reduce risk.',
+  'Del Playa’s bluffs face erosion risks. Waves and rainwater weaken the bluff, and El Niño conditions increase the severity of the problem.',
+  'Immediate action should focus on drainage and public safety. Improving drainage, implementing drainage reviews, educating residents, and creating plans can reduce risk.',
   'Long-term solutions require property-specific planning. Coastal armoring may help some properties but has drawbacks, while cutbacks and managed retreat may become necessary.',
 ];
  
