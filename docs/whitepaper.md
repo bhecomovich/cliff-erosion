@@ -1,5 +1,5 @@
 ---
-id: zombie
+id: bluffs
 title: Cliff Erosion White Paper
 hide_title: true
 hide_table_of_contents: true
