@@ -24,17 +24,37 @@ Our paper analyzes what makes the Del Playa bluffs fail, weighs possible solutio
 
 ![A picture of a zombie with its arms wrapped around a tree](/img/zombie.jpg)
 
-## 2. Two Quotes about Zombie Physiology {#twoquotes}
+## 2. The Problem {#twoquotes}
 
-Two esteemed biologists have made the following observations about the existence of zombies:
+Most coastal communities keep homes set back from the cliff edge or protect them with large-scale engineering. Del Playa Drive has neither. Its oceanfront lots were developed before modern coastal hazard mapping, so multi-story student apartments now sit directly on top of unstable marine terraces. Collapses on the bluffs are hard to predict. Storms make them more likely, but they also happen in years without El Niño [1]. To see why, it helps to start with what the bluffs are made of.
 
-> "We know that they are here and live among us. That has been conclusively proven. The only question is when they are coming for us." — E. O. Wilson
+### Geology of the Isla Vista Bluffs
+The Isla Vista bluffs are made of two very different layers, and each one fails in its own way.
 
-and
+The lower layer is bedrock of the Sisquoc Formation, laid down in the late Miocene to early Pliocene. It is a soft, poorly cemented mix of diatomaceous mudstone, siltstone, and clay [21]. Folding in the Santa Barbara fold belt has left it heavily fractured, and its bedding planes dip toward the sea, giving the rock built-in planes of weakness that slope toward the water. Waves work into these cracks and carve a notch at the base. Once enough of the base is gone, blocks above it slide or drop into the surf.	
 
-> "The only people who don't believe in zombies are those ignorant of the science." — Richard Dawkins
+On top of the Sisquoc sits a cap of late Pleistocene marine terrace deposits, roughly 5 to 10 feet thick. This layer is composed of loose, poorly sorted sand and silt with some weakly cemented gravel. It has almost no cohesion, so it washes away easily and can be hollowed out from the inside by water moving through it. Rain soaks into the sand quickly, but the mudstone underneath lets very little through. Water collects where the two layers meet, pressure builds, and the sand above can slump. Every property is different, but this two-layer setup is why the bluffs can fail at the bottom, at the top, or both.
 
-While many theories exist about the exact mechanism behind zombie infections, the most prominent one was made famous in the video game and television series *The Last of Us*. Essentially, a mutated strain of Ophiocordyceps — a real-world "zombie ant" fungus [1] — evolved to survive human body temperature and infect the brain, turning its living host into a hyper-aggressive puppet whose sole drive is to spread the fungus to others through chewing into their flesh.[^fungus]
+### How Bluff Failure Occurs
+Three processes drive erosion along Del Playa Drive:
+- Marine undercutting. Waves hit the base of the bluff, pull out sediment, and pry at cracks in the rock. As the base retreats, the material above loses its support and falls.
+- Rainfall infiltration and slumping. Rain seeps into the terrace sand and collects on top of the mudstone. The trapped water pushes the sand grains apart and weakens the upper layer until it slides.
+- Surface runoff and concentrated drainage. Water from roofs, pavement, and broken drains can run toward the bluff edge. When it all flows to one spot, it cuts into the face and sends even more water into the sand [9].
+
+These processes often occur together. For example, a bluff already undercut by waves is more at risk when a long storm has soaked the ground above it. Therefore, a solution strategy has to include multiple solutions to combat all three erosion processes. A seawall alone can't stop every kind of failure, so drainage also has to be considered in a solution plan.
+
+### Why This Winter Matters
+El Niño turns these everyday processes into a much bigger threat. During an El Niño, warm water spreads across the Pacific toward North America. Warmer water expands, raising local sea levels so that even normal tides carry waves higher up the bluff. El Niño winters also tend to steer atmospheric river storms toward California, bringing long, heavy rains that soak the terrace sand, while winter swells from the west and northwest pound the base of the cliffs. The result is a bluff attacked from below by surf and from above by water, often in the same week.
+
+That is the forecast for this winter. In its November 12, 2026 outlook, NOAA's Climate Prediction Center put the chance of strong to very strong El Niño conditions lasting through January–March 2027 at more than 79% [12]. Isla Vista has been here before. During the 1997–98 El Niño, the strongest on record at the time, the community debated building a seawall to hold the bluffs back [1]. Today, about 30 of the roughly 80 bluff-top properties have already been cut back [13], and most of the people living on the edge are students who were not even alive during that last major event.
+
+El Niño won't decide exactly which section of bluff fails or when. But it raises the odds across the whole winter, which means the first steps in this paper are needed in the next few months, not the next few years.
+
+### Public Safety and Housing Impacts
+Bluff erosion is a safety problem and a housing problem at the same time. The February 2024 collapse showed how one small failure can push dozens of people out of their homes overnight [2]. Evacuated students miss class and work and have to find transportation and a place to sleep. This is especially challenging for students without savings or family nearby. And tenants have almost no say over drainage upkeep, engineering reviews, or repairs to the buildings they live in.
+
+The danger reaches past the oceanfront apartments. People gather at the bluff edge, and beachgoers sit right below the cliffs. Because collapses happen without warning, a cliff that looks solid can give people a false sense of safety. Additionally, those who aren’t residents of Isla Vista may not be aware of the threats the bluffs pose. Poorly marked edges add an additional fall risk, especially at night.
+
 
 ## 3. A Four-Step Plan {#foursteps}
 
