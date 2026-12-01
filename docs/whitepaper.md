@@ -37,9 +37,9 @@ On top of the Sisquoc sits a cap of late Pleistocene marine terrace deposits, ro
 
 ### How Bluff Failure Occurs
 Three processes drive erosion along Del Playa Drive:
-- Marine undercutting. Waves hit the base of the bluff, pull out sediment, and pry at cracks in the rock. As the base retreats, the material above loses its support and falls.
-- Rainfall infiltration and slumping. Rain seeps into the terrace sand and collects on top of the mudstone. The trapped water pushes the sand grains apart and weakens the upper layer until it slides.
-- Surface runoff and concentrated drainage. Water from roofs, pavement, and broken drains can run toward the bluff edge. When it all flows to one spot, it cuts into the face and sends even more water into the sand [9].
+- **Marine undercutting.** Waves hit the base of the bluff, pull out sediment, and pry at cracks in the rock. As the base retreats, the material above loses its support and falls.
+- **Rainfall infiltration and slumping.** Rain seeps into the terrace sand and collects on top of the mudstone. The trapped water pushes the sand grains apart and weakens the upper layer until it slides.
+- **Surface runoff and concentrated drainage.** Water from roofs, pavement, and broken drains can run toward the bluff edge. When it all flows to one spot, it cuts into the face and sends even more water into the sand [9].
 
 These processes often occur together. For example, a bluff already undercut by waves is more at risk when a long storm has soaked the ground above it. Therefore, a solution strategy has to include multiple solutions to combat all three erosion processes. A seawall alone can't stop every kind of failure, so drainage also has to be considered in a solution plan.
 
