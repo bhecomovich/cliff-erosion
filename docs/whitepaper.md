@@ -30,6 +30,9 @@ Our paper analyzes what makes the Del Playa bluffs fail, weighs possible solutio
 
 Most coastal communities keep homes set back from the cliff edge or protect them with large-scale engineering. Del Playa Drive has neither. Its oceanfront lots were developed before modern coastal hazard mapping, so multi-story student apartments now sit directly on top of unstable marine terraces. Collapses on the bluffs are hard to predict. Storms make them more likely, but they also happen in years without El Niño [1]. To see why, it helps to start with what the bluffs are made of.
 
+![A picture of a balcony falling over the edge of a cliff](/img/image5.png)
+![A picture from a partially collapsed balcony](/img/image6.png)
+
 ### Geology of the Isla Vista Bluffs
 The Isla Vista bluffs are made of two very different layers, and each one fails in its own way.
 
@@ -64,6 +67,11 @@ To see how this risk looks from the ground, we surveyed 33 UCSB students about h
 
 What students didn't know was what to do about it. Only one of the 33 knew who to contact about dangerous bluff conditions. That gap matters especially in Isla Vista because the population turns over every year. Each fall brings new residents who are unaware of past collapses, don't know the history of their building, and have no idea who to call when they spot a new crack or a broken fence. Our sample is small and can't speak for every resident, but the pattern is clear: students are paying attention to the bluffs, and no one has shown them how to act on what they see. In a winter where greater rainfall is expected, it’s important that everyone knows how to report unsafe bluff conditions in order to keep students and residents safe.
 
+![Figure 1: Student Frequency Near Del Playa and Bluff Top Areas](/img/image7.png)
+![Figure 2: Student knowledge of Bluff Hazard Reporting](/img/image8.png)
+![Figure 3: Student Concern about Bluff Safety and Rain/Weather Effects](/img/image1.png)
+![Figure 4: Student observation of bluff erosion, collapse, or closures](/img/image2.png)
+
 ## 4. Current Policy and Opportunities for Improvement {#policy}
 
 Table 1 summarizes the cost of each measure, based on our own detailed economic analysis.
@@ -94,7 +102,7 @@ Ed St. George is an owner of multiple properties along Del Playa, and keeps his 
 
 A national consumer estimate puts the installation of a new yard drainage system at $2,200 to $6,800 [5], but most properties already have some sort of drainage, and only need upkeep and repairs. Owners can handle upkeep and simple fixes on their own and contract out larger repairs. Owners farther from the edge should keep up with drainage too, since runoff can damage the bluff even if it is outside the County's monitoring line.
 
-
+![An image of a clean gutter](/img/image3.png)
 
 **Regional comparison: Puget Sound, Washington.** Prolonged rain in the winter of 1996–1997 set off widespread shallow landslides in the Puget Lowland [15]. Bluff retreat there also depends on waves, geology, and beach characteristics [3]. The setting differs from Isla Vista, but the lesson carries over: water coming from the land side matters as much as the waves.
 
@@ -131,7 +139,8 @@ The hardest open question is who pays. Before rolling out evacuation plans, the 
 ### Evaluate Coastal Armoring Where Appropriate
 Coastal armoring means building barriers that shield cliffs from waves. The main types are seawalls, riprap, and revetments. Seawalls are mostly vertical and sit at the base of the bluff, while riprap and revetments are sloped rock structures that absorb wave energy. As of 2005, about 10% of California's coast was armored [11]. They are typically found in more populated areas and much of it built after buildings were already threatened [14]. 
 
-
+![An image of a seawall](/img/image4.png)
+![An image of a riprap](/img/image10.png)
 
 Armoring could slow wave undercutting at some Del Playa properties. It would do nothing, though, about rain soaking into the upper bluff or water building up on top of the mudstone. It is also expensive to build and maintain, and seawalls are rarely removed once they are in place. When they wear out, they are usually strengthened or replaced, which commits a community to them for good [11,16]. While sloped structures take up more beach space, seawalls can make it more difficult or even impossible to access the beach [6,16].
 
