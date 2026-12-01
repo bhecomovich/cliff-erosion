@@ -22,7 +22,9 @@ The bluffs along Del Playa Drive are one of Isla Vista’s defining features and
 Our paper analyzes what makes the Del Playa bluffs fail, weighs possible solutions, and proposes a plan that Isla Vista can start this winter. We explore drainage improvements, stronger bluff monitoring, hazard reporting and education, evacuation planning, coastal armoring, and managed retreat, drawing on the geology of the bluffs, current County rules, coastal management research, and our survey of University of California, Santa Barbara (UCSB) students. Since no single fix addresses both waves at the base and water soaking in from above, our plan works in phases. Before and during this El Niño winter, owners should fix drainage, the County should add a drainage review once buildings are within 20 feet of the edge, and students should learn how to report hazards and what to do if they have to evacuate. Over the longer term, the County should decide property by property whether armoring, cutbacks, or managed retreat makes sense. Together, these steps target the causes of bluff failure while protecting the people who live on and around the bluffs.
 
 
-![A picture of a zombie with its arms wrapped around a tree](/img/zombie.jpg)
+![A picture of a "Welcome to Isla Vista" sign](/img/image11.png)
+![A picture of the bluffs with supporting columns holding up a deck](/img/image9.png)
+
 
 ## 2. The Problem {#problem}
 
