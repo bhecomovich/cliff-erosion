@@ -18,7 +18,7 @@ const sidebars = {
     {
       type: 'doc',
       id: 'zombie',
-      label: 'Defending our Home',
+      label: 'Reducing Bluff Erosion Risk Along Del Playa Drive',
       className: 'sidebar-paper-title',
     },
     {
