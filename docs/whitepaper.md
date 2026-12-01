@@ -152,15 +152,12 @@ Planning should start before displacement is unavoidable, beginning with an inve
 
 
 
-## 6. Call to Action {#calltoaction}
+## 6. Implementation Roadmap {#roadmap}
 
-We hope that this information inspires immediate action among Isla Vista residents. We can't wait for the zombies to arrive before we act. Mathematical models of an outbreak suggest that only quick, aggressive action can prevent the collapse of society once zombies appear [2]. Every month of delay makes the walls more expensive and the hordes harder to stop. We urge the district's Board of Directors to adopt the four-step plan before the end of the year.
+## 7. Conclusion {#conclusion}
 
 ---
 
-### Appendix A. Survey Methodology {#appendix-a}
-
-The survey was conducted using the ZAS (Zombie Apocalypse Survey), a widely-used national scale devised by Kenneth Smith. The ZAS asks respondents to rate their agreement with a series of statements about zombie survival on a five-point scale, from "strongly disagree" to "strongly agree." We recruited 173 undergraduate students on and around the UCSB campus, and all responses were anonymous.
 
 ### References {#references}
 
