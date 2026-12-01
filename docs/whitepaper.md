@@ -15,7 +15,7 @@ description: "A white paper outlining the problem with cliff erosion and an anal
   <span>**Maxwell Wilde**<br/>UC Santa Barbara</span>
 </div>
 
-## 1. Executive Summary {#executive}
+## 1. Introduction {#intro}
 
 The bluffs along Del Playa Drive are one of Isla Vista’s defining features and are slowly falling into the ocean. In February 2024, a bluff collapse damaged an apartment balcony, forcing 45 people to evacuate their home [2]. While the risk of collapses is exacerbated by rain, the collapses are still unpredictable and they pose a great threat to those living on Del Playa and in the Isla Vista community. To make matters worse, this year’s winter storm further raises the stakes. El Niño conditions are predicted to be severe this winter, which means higher seas, bigger surf, and heavier rain hitting a bluff that already fails in ordinary years.
 
@@ -24,7 +24,7 @@ Our paper analyzes what makes the Del Playa bluffs fail, weighs possible solutio
 
 ![A picture of a zombie with its arms wrapped around a tree](/img/zombie.jpg)
 
-## 2. The Problem {#twoquotes}
+## 2. The Problem {#problem}
 
 Most coastal communities keep homes set back from the cliff edge or protect them with large-scale engineering. Del Playa Drive has neither. Its oceanfront lots were developed before modern coastal hazard mapping, so multi-story student apartments now sit directly on top of unstable marine terraces. Collapses on the bluffs are hard to predict. Storms make them more likely, but they also happen in years without El Niño [1]. To see why, it helps to start with what the bluffs are made of.
 
@@ -56,13 +56,13 @@ Bluff erosion is a safety problem and a housing problem at the same time. The Fe
 The danger reaches past the oceanfront apartments. People gather at the bluff edge, and beachgoers sit right below the cliffs. Because collapses happen without warning, a cliff that looks solid can give people a false sense of safety. Additionally, those who aren’t residents of Isla Vista may not be aware of the threats the bluffs pose. Poorly marked edges add an additional fall risk, especially at night.
 
 
-## 3. UCSB Student Survey {#foursteps}
+## 3. UCSB Student Survey {#survey}
 
 To see how this risk looks from the ground, we surveyed 33 UCSB students about how often they spend time near the bluffs and how they feel about erosion and El Niño. Most respondents said they were concerned about bluff erosion and about how El Niño could affect the cliffs this winter. That concern comes from what they have seen. More than half (57.6%, or 19 students) had noticed erosion, collapsed sections, or closures during their time at UCSB.
 
 What students didn't know was what to do about it. Only one of the 33 knew who to contact about dangerous bluff conditions. That gap matters especially in Isla Vista because the population turns over every year. Each fall brings new residents who are unaware of past collapses, don't know the history of their building, and have no idea who to call when they spot a new crack or a broken fence. Our sample is small and can't speak for every resident, but the pattern is clear: students are paying attention to the bluffs, and no one has shown them how to act on what they see. In a winter where greater rainfall is expected, it’s important that everyone knows how to report unsafe bluff conditions in order to keep students and residents safe.
 
-## 4. Current Policy and Opportunities for Improvement {#costs}
+## 4. Current Policy and Opportunities for Improvement {#policy}
 
 Table 1 summarizes the cost of each measure, based on our own detailed economic analysis.
 
@@ -80,7 +80,7 @@ Table 1 summarizes the cost of each measure, based on our own detailed economic 
 We recognize the cost of these measures is quite large. We therefore suggest a 2.5% wealth tax on Oprah, who lives in nearby Montecito.
 :::
 
-## 5. Proposed Solutions and Policy Recommendations {#survey}
+## 5. Proposed Solutions and Policy Recommendations {#solutions}
 
 We recommend a phased approach. The first four steps cost relatively less money and can begin right away this winter. The last two are longer-term decisions that should be made on a property by property basis.
 
