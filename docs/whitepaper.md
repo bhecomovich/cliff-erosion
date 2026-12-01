@@ -71,8 +71,7 @@ Table 1 summarizes the cost of each measure, based on our own detailed economic 
 | 20 feet | Twice-yearly measurements; site-specific geotechnical study requested when the foundation reaches this distance | Document drainage, assess exposed features, and track corrective work |
 | 15 feet | Notice of Violation requiring the geotechnical study | Confirm that identified drainage or structural concerns have been addressed or are under review |
 | 10 feet | Notice to Vacate for affected portions of the structure; abatement based on site-specific assessment | Activate building-specific notification and tenant support plans |
-| Measure 4 | Food Supplies | $34 million |
-| **Total** | | **$1.859 billion** |
+
 
 <p><strong>Table 1.</strong> Economic analysis.</p>
 
