@@ -56,26 +56,21 @@ Bluff erosion is a safety problem and a housing problem at the same time. The Fe
 The danger reaches past the oceanfront apartments. People gather at the bluff edge, and beachgoers sit right below the cliffs. Because collapses happen without warning, a cliff that looks solid can give people a false sense of safety. Additionally, those who aren’t residents of Isla Vista may not be aware of the threats the bluffs pose. Poorly marked edges add an additional fall risk, especially at night.
 
 
-## 3. A Four-Step Plan {#foursteps}
+## 3. UCSB Student Survey {#foursteps}
 
-We want to suggest a four-step plan for the Isla Vista Community Services District:
+To see how this risk looks from the ground, we surveyed 33 UCSB students about how often they spend time near the bluffs and how they feel about erosion and El Niño. Most respondents said they were concerned about bluff erosion and about how El Niño could affect the cliffs this winter. That concern comes from what they have seen. More than half (57.6%, or 19 students) had noticed erosion, collapsed sections, or closures during their time at UCSB.
 
-1. **Build City Walls** - Construct a 12-foot-thick city wall around Isla Vista's perimeter, which will create a defensible space to hold back the zombies.
-2. **Buy Small Munitions** - Purchase small munitions to properly arm our residents.
-3. **Biological Research** - Increase funding for biological research at UCSB to cure zombie infections.
-4. **Store Food Supplies** - Buy non-perishable food supplies in case residents are stranded for several months.
+What students didn't know was what to do about it. Only one of the 33 knew who to contact about dangerous bluff conditions. That gap matters especially in Isla Vista because the population turns over every year. Each fall brings new residents who are unaware of past collapses, don't know the history of their building, and have no idea who to call when they spot a new crack or a broken fence. Our sample is small and can't speak for every resident, but the pattern is clear: students are paying attention to the bluffs, and no one has shown them how to act on what they see. In a winter where greater rainfall is expected, it’s important that everyone knows how to report unsafe bluff conditions in order to keep students and residents safe.
 
-These measures should increase our ability to withstand the incoming hordes.
-
-## 4. Cost Analysis {#costs}
+## 4. Current Policy and Opportunities for Improvement {#costs}
 
 Table 1 summarizes the cost of each measure, based on our own detailed economic analysis.
 
-| Measure | Items | Cost |
+| Distance from bluff edge | Existing County response [4] | Proposed addition |
 | :---- | :---- | :---- |
-| Measure 1 | City Walls | $1.75 billion |
-| Measure 2 | Munitions | $50 million |
-| Measure 3 | Research | $25 million |
+| 20 feet | Twice-yearly measurements; site-specific geotechnical study requested when the foundation reaches this distance. | $1.75 billion |
+| 15 feet | Munitions | $50 million |
+| 10 feet | Research | $25 million |
 | Measure 4 | Food Supplies | $34 million |
 | **Total** | | **$1.859 billion** |
 
