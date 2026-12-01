@@ -165,8 +165,29 @@ Planning should start before displacement is unavoidable, beginning with an inve
 
 
 ## 6. Implementation Roadmap {#roadmap}
+The County's Planning and Development Department should lead a working group with property owners, UCSB, the Parks District, and tenant representatives. The roadmap below splits the work into immediate prevention and education, policy changes, and longer-term adaptation. Timelines and completion measures are proposed targets, not existing commitments.
+
+| Category and action | Lead and partners | Proposed timing | Measure of completion |
+| :---: | :---: | :---: | :---: |
+| Prevention: inspect drainage and correct defects | Property owners; County oversight | Before each rainy season | All monitored properties submit checks; repairs documented |
+| Public safety: expand reporting page, signage and education | County; UCSB; Parks District; owners | Before winter storms | Guide distributed; signage checked; reporting knowledge reassessed |
+| Tenant protection: building evacuation plans | Owners; County; UCSB | At move-in; review annually | Plans distributed; contacts confirmed |
+| Policy: add drainage review to monitoring | County; property owners | Spring 2027 | Checklist adopted; follow-up process established |
+| Storm response: targeted follow-up inspections | County; qualified professionals | After major storms as warranted | Priority sites reviewed; hazards addressed |
+| Coastal engineering: assess armoring and cutbacks | County; owners; Coastal Commission | Within 1–2 years | Priority property-level alternatives assessed |
+| Adaptation: develop retreat and housing strategy | County; coastal agencies; owners; tenant representatives | Within 2–3 years | Feasibility, funding, and housing options defined |
+| Accountability: publish annual progress record | County | Annually | Inspection, repair, closure, and displacement records reviewed |
+
+Each year, the County should publish a short progress record covering drainage checks, response times for reported hazards, repairs, evacuation plans, closures, and displaced residents. These numbers should be read alongside storm severity, since a harsh winter can cause more failures even when prevention is improving. 
 
 ## 7. Conclusion {#conclusion}
+The bluffs in Isla Vista face multiple forms of erosion that pose a danger to the community, especially with the El Niño storms this winter. Ocean waves attack the base of the bluffs, while rainfall weakens the loose upper terrace. While erosion cannot be stopped entirely, property owners and residents can reduce the risk by keeping drainage systems maintained to direct rainwater away from the cliff edge. Additionally, the County should improve public awareness and reporting systems so residents can recognize and report hazards. Preparing tenants for possible evacuations, including providing information about transportation and temporary housing, can also reduce the disruption when a collapse or closure does occur.
+
+Because some erosion will continue to occur despite these precautions, the County should implement drainage inspections and site assessments to the existing 20-foot monitoring process to identify drainage problems, new erosion, and other warning signs. Targeted follow-up inspections should be conducted, especially after major storms, based on past inspection information and resident reports. Keeping record of inspections, repairs, reported hazards, closures, and displacement would allow the County to evaluate current measures and guide future decisions.
+
+In the longer term, maintenance alone won’t be able to protect some properties, so adaptation is necessary. Coastal armoring would reduce undercutting at the base of the bluff, but doesn’t solve rainfall erosion in the upper cliffs and comes with its own environmental, accessibility, construction, and maintenance costs. Proposals for seawalls, riprap, or revetments should be evaluated on a property-by-property basis. Where armoring or continued maintenance becomes impractical, cutbacks and managed retreat should be considered, which involves planning for replacement housing, tenant protection, and funding. Having a plan in place allows for retreat to happen quickly, before it becomes an emergency.
+
+
 
 ---
 
@@ -174,13 +195,46 @@ Planning should start before displacement is unavoidable, beginning with an inve
 ### References {#references}
 
 <div>
+[1] C. McDermott, "UC Santa Barbara students return to Isla Vista, where El Niño threatens cliff collapse," Santa Barbara Independent, Sep. 22, 2026. [Online]. Available: https://www.independent.com/2026/09/22/uc-santa-barbara-students-return-to-isla-vista-where-el-nino-threatens-cliff-collapse/
+  
+[2] N. Goldberg, "Drone footage: Isla Vista bluff collapses in storm, damaging a student apartment balcony," Los Angeles Times, Feb. 6, 2024. [Online]. Available: https://www.latimes.com/california/story/2024-02-06/isla-vista-bluff-collapses-during-storm-damaging-a-student-apartment-balcony
 
-[1] D. P. Hughes, S. B. Andersen, N. L. Hywel-Jones, W. Himaman, J. Billen, and J. J. Boomsma, "Behavioral mechanisms and morphological symptoms of zombie ants dying from fungal infection," *BMC Ecol.*, vol. 11, Art. no. 13, May 2011, doi: 10.1186/1472-6785-11-13.
+[3] H. M. Shipman, "Coastal bluffs and sea cliffs on Puget Sound, Washington," in Formation, Evolution, and Stability of Coastal Cliffs—Status and Trends, M. A. Hampton and G. B. Griggs, Eds. Reston, VA, USA: U.S. Geological Survey, 2004, Prof. Paper 1693, pp. 81–94.
 
-[2] P. Munz, I. Hudea, J. Imad, and R. J. Smith?, "When zombies attack!: Mathematical modelling of an outbreak of zombie infection," in *Infectious Disease Modelling Research Progress*, J. M. Tchuenche and C. Chiyaka, Eds. Hauppauge, NY, USA: Nova Science, 2009, pp. 133–150.
+[4] Santa Barbara County Planning and Development, "Isla Vista bluff policy," Santa Barbara, CA, USA, Aug. 2024. [Online]. Available: https://content.civicplus.com/api/assets/31504ee9-0731-4344-ae84-e77943cf5142
+
+[5] Angi, "What is a French drain and how does it work?" Accessed: Nov. 27, 2026. [Online]. Available: https://www.angi.com/articles/what-is-a-french-drain.htm
+
+[6] California Coastal Commission, Sea Level Rise Policy Guidance, 2024 update, San Francisco, CA, USA, Nov. 13, 2024. [Online]. Available: https://documents.coastal.ca.gov/assets/slr/guidance/2024/2024AdoptedSLRPolicyGuidanceUpdate.pdf
+
+[7] City of Ventura, "Construction contract for Surfers Point managed retreat Phase 2," City Council agenda item, Ventura, CA, USA, 2024. [Online]. Available: https://www.cityofventura.ca.gov/DocumentCenter/View/41505/5
+
+[8] County of Santa Barbara, "Ordinance No. 5196," Santa Barbara, CA, USA. Accessed: Nov. 27, 2026. [Online]. Available: https://content.civicplus.com/api/assets/bfd542cc-0cf4-44a5-87cc-d6abdf6d05bb
+
+[9] NOAA Office for Coastal Management, Adapting to a Changing Coast: Options for Property Owners. Silver Spring, MD, USA: National Oceanic and Atmospheric Administration, 2017. [Online]. Available: https://repository.library.noaa.gov/view/noaa/42114/noaa_42114_DS1.pdf
+
+[10] Isla Vista Recreation and Parks District, "Bluff-top parks." Accessed: Nov. 27, 2026. [Online]. Available: https://ivparks.org/isla-vista-district-parks/bluff-top-parks/
+
+[11] Monterey Bay National Marine Sanctuary, Coastal Erosion and Armoring, Monterey, CA, USA, 2005. [Online]. Available: https://montereybay.noaa.gov/media/resourcepro/resmanissues/pdf/061305erosion.pdf
+
+[12] NOAA Climate Prediction Center, "El Niño/Southern Oscillation (ENSO) diagnostic discussion," Nov. 12, 2026. [Online]. Available: https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.html
+
+[13] R. Caraway, "Capps shares one-year update on efforts to improve Isla Vista bluff safety," Noozhawk, 2024. [Online]. Available: https://www.noozhawk.com/capps-shares-one-year-update-on-isla-vista-bluffs-safety-plan/
+
+[14] U.S. Army Corps of Engineers, California Regional Assessment, National Shoreline Management Study, Sep. 2018. [Online]. Available: https://usace.contentdm.oclc.org/digital/api/collection/p16021coll2/id/2962/download
+
+[15] R. L. Baum, A. F. Chleborad, and R. L. Schuster, "Landslides triggered by the winter 1996–97 storms in the Puget Lowland, Washington," U.S. Geological Survey, Reston, VA, USA, Open-File Rep. 98-239, 1998. [Online]. Available: https://pubs.usgs.gov/publication/ofr98239
+
+[16] G. B. Griggs, "The Impacts of Coastal Armoring," Shore & Beach, vol. 73, no. 1, pp. 13–22, Winter 2005.
+
+[17] San Diego Association of Governments, "SANDAG and NCTD celebrate the completion of Del Mar Bluffs Stabilization Phase 4," Jan. 13, 2021. [Online]. Available: https://www.sandag.org/news/sandag-and-nctd-celebrate-completion-of-del-mar-bluffs-stabilization-phase-4-2021-01-13
+
+[18] County of Santa Barbara Planning and Development, "Isla Vista coastal bluffs," ReadySBC. Accessed: Nov. 27, 2026. [Online]. Available: https://www.readysbc.org/pl-isla-vista-coastal-bluffs
+
+[19] California Coastal Commission, "Local Coastal Program Local Assistance Grant Program." Accessed: Nov. 27, 2026. [Online]. Available: https://coastal.ca.gov/lcp/grants/
+
+[20] California State Coastal Conservancy, "Grants." Accessed: Nov. 27, 2026. [Online]. Available: https://scc.ca.gov/grants/
+
+[21] A. G. Sylvester, "Isla Vista beach cliff erosion," UCSB Department of Geological Sciences, Santa Barbara, CA, USA, 1999–2002. [Online]. Available: https://sylvester.faculty.geol.ucsb.edu/UCSB_Beaches/IVCLIFFS/IVclifferosion3.html 
 
 </div>
-
-[^ivcsd]: Isla Vista is an unincorporated community, so it has no city council. The Community Services District's elected Board of Directors is the closest thing it has to one.
-
-[^fungus]: The real *Ophiocordyceps unilateralis* infects carpenter ants. An infected ant leaves its colony, clamps its jaws onto a leaf vein, and dies there, and the fungus then grows out of its head to release spores onto new ants. Fortunately, it is not known to infect humans.
