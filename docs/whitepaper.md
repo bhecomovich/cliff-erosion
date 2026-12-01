@@ -15,7 +15,7 @@ description: "A white paper outlining the problem with cliff erosion and an anal
   <span>**Maxwell Wilde**<br/>UC Santa Barbara</span>
 </div>
 
-## 1. Introduction {#intro}
+## Introduction {#intro}
 
 The bluffs along Del Playa Drive are one of Isla Vista’s defining features and are slowly falling into the ocean. In February 2024, a bluff collapse damaged an apartment balcony, forcing 45 people to evacuate their home [2]. While the risk of collapses is exacerbated by rain, the collapses are still unpredictable and they pose a great threat to those living on Del Playa and in the Isla Vista community. To make matters worse, this year’s winter storm further raises the stakes. El Niño conditions are predicted to be severe this winter, which means higher seas, bigger surf, and heavier rain hitting a bluff that already fails in ordinary years.
 
@@ -26,7 +26,7 @@ Our paper analyzes what makes the Del Playa bluffs fail, weighs possible solutio
 ![A picture of the bluffs with supporting columns holding up a deck](/img/image9.png)
 
 
-## 2. The Problem {#problem}
+## The Problem {#problem}
 
 Most coastal communities keep homes set back from the cliff edge or protect them with large-scale engineering. Del Playa Drive has neither. Its oceanfront lots were developed before modern coastal hazard mapping, so multi-story student apartments now sit directly on top of unstable marine terraces. Collapses on the bluffs are hard to predict. Storms make them more likely, but they also happen in years without El Niño [1]. To see why, it helps to start with what the bluffs are made of.
 
@@ -61,7 +61,7 @@ Bluff erosion is a safety problem and a housing problem at the same time. The Fe
 The danger reaches past the oceanfront apartments. People gather at the bluff edge, and beachgoers sit right below the cliffs. Because collapses happen without warning, a cliff that looks solid can give people a false sense of safety. Additionally, those who aren’t residents of Isla Vista may not be aware of the threats the bluffs pose. Poorly marked edges add an additional fall risk, especially at night.
 
 
-## 3. UCSB Student Survey {#survey}
+## UCSB Student Survey {#survey}
 
 To see how this risk looks from the ground, we surveyed 33 UCSB students about how often they spend time near the bluffs and how they feel about erosion and El Niño. Most respondents said they were concerned about bluff erosion and about how El Niño could affect the cliffs this winter. That concern comes from what they have seen. More than half (57.6%, or 19 students) had noticed erosion, collapsed sections, or closures during their time at UCSB.
 
@@ -72,9 +72,8 @@ What students didn't know was what to do about it. Only one of the 33 knew who t
 ![Figure 3: Student Concern about Bluff Safety and Rain/Weather Effects](/img/image1.png)
 ![Figure 4: Student observation of bluff erosion, collapse, or closures](/img/image2.png)
 
-## 4. Current Policy and Opportunities for Improvement {#policy}
-
-Table 1 summarizes the cost of each measure, based on our own detailed economic analysis.
+## Current Policy and Opportunities for Improvement {#policy}
+Santa Barbara County's August 2024 Isla Vista Bluff Policy tracks buildings as erosion brings them closer to the edge, calling for geotechnical studies and stepping up its response at set distances [4]. The table below shows these thresholds alongside the additions we propose.
 
 | Distance from bluff edge | Existing County response [4] | Proposed addition |
 | :---- | :---- | :---- |
@@ -82,14 +81,11 @@ Table 1 summarizes the cost of each measure, based on our own detailed economic 
 | 15 feet | Notice of Violation requiring the geotechnical study | Confirm that identified drainage or structural concerns have been addressed or are under review |
 | 10 feet | Notice to Vacate for affected portions of the structure; abatement based on site-specific assessment | Activate building-specific notification and tenant support plans |
 
+These thresholds give the County a consistent way to flag buildings as they get closer to the edge, but the policy is mostly reactive. A building can be measured for years before anyone is told to leave, and by the 10-foot mark the options are few and expensive. Distance alone also doesn't tell you how stable a bluff is. Two properties with the same setback can have very different drainage, cracking, slopes, or histories of nearby failures.
 
-<p><strong>Table 1.</strong> Economic analysis.</p>
+No single agency owns this problem. The County handles local building safety and bluff monitoring. The California Coastal Commission reviews coastal development under the California Coastal Act, weighing public access, coastal resources, and natural shoreline processes [6]. Property owners maintain their buildings and drains. The Isla Vista Recreation and Parks District runs the bluff-top parks, and UCSB can help students who need information or housing [10]. A workable policy has to spell out how these groups coordinate, because none of them can solve this alone.
 
-:::warning[How to pay for measures]
-We recognize the cost of these measures is quite large. We therefore suggest a 2.5% wealth tax on Oprah, who lives in nearby Montecito.
-:::
-
-## 5. Proposed Solutions and Policy Recommendations {#solutions}
+## Proposed Solutions and Policy Recommendations {#solutions}
 
 We recommend a phased approach. The first four steps cost relatively less money and can begin right away this winter. The last two are longer-term decisions that should be made on a property by property basis.
 
@@ -164,7 +160,7 @@ Planning should start before displacement is unavoidable, beginning with an inve
 
 
 
-## 6. Implementation Roadmap {#roadmap}
+## Implementation Roadmap {#roadmap}
 The County's Planning and Development Department should lead a working group with property owners, UCSB, the Parks District, and tenant representatives. The roadmap below splits the work into immediate prevention and education, policy changes, and longer-term adaptation. Timelines and completion measures are proposed targets, not existing commitments.
 
 | Category and action | Lead and partners | Proposed timing | Measure of completion |
@@ -180,7 +176,7 @@ The County's Planning and Development Department should lead a working group wit
 
 Each year, the County should publish a short progress record covering drainage checks, response times for reported hazards, repairs, evacuation plans, closures, and displaced residents. These numbers should be read alongside storm severity, since a harsh winter can cause more failures even when prevention is improving. 
 
-## 7. Conclusion {#conclusion}
+## Conclusion {#conclusion}
 The bluffs in Isla Vista face multiple forms of erosion that pose a danger to the community, especially with the El Niño storms this winter. Ocean waves attack the base of the bluffs, while rainfall weakens the loose upper terrace. While erosion cannot be stopped entirely, property owners and residents can reduce the risk by keeping drainage systems maintained to direct rainwater away from the cliff edge. Additionally, the County should improve public awareness and reporting systems so residents can recognize and report hazards. Preparing tenants for possible evacuations, including providing information about transportation and temporary housing, can also reduce the disruption when a collapse or closure does occur.
 
 Because some erosion will continue to occur despite these precautions, the County should implement drainage inspections and site assessments to the existing 20-foot monitoring process to identify drainage problems, new erosion, and other warning signs. Targeted follow-up inspections should be conducted, especially after major storms, based on past inspection information and resident reports. Keeping record of inspections, repairs, reported hazards, closures, and displacement would allow the County to evaluate current measures and guide future decisions.
