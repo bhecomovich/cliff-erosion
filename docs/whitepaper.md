@@ -135,44 +135,13 @@ The hardest open question is who pays. Before rolling out evacuation plans, the 
 ### Evaluate Coastal Armoring Where Appropriate
 Coastal armoring means building barriers that shield cliffs from waves. The main types are seawalls, riprap, and revetments. Seawalls are mostly vertical and sit at the base of the bluff, while riprap and revetments are sloped rock structures that absorb wave energy. As of 2005, about 10% of California's coast was armored [11]. They are typically found in more populated areas and much of it built after buildings were already threatened [14]. 
 
-![An image of a seawall](/img/image4.png)
-<sub><em>Seawall</em></sub>
-![An image of a riprap](/img/image10.png)
-
-
-<table>
-  <tr>
-    <td align="center">
-      <img src="/img/image4.png" alt="An image of a seawall" width="350" />
-      <br />
-      <em>Seawall</em>
-    </td>
-    <td align="center">
-      <img src="/img/image10.png" alt="An image of riprap" width="350" />
-      <br />
-      <em>Riprap and revetment</em>
-    </td>
-  </tr>
-</table>
-
-
-<div style={{display: 'flex', justifyContent: 'center', gap: '20px', flexWrap: 'wrap', margin: '1.5rem 0'}}>
-  <figure style={{margin: 0, textAlign: 'center'}}>
-    <img src="/cliff-erosion/img/image4.png" alt="An image of a seawall" width="350" />
-    <figcaption><em>Seawall</em></figcaption>
-  </figure>
-  <figure style={{margin: 0, textAlign: 'center'}}>
-    <img src="/cliff-erosion/img/image10.png" alt="An image of riprap" width="350" />
-    <figcaption><em>Riprap and revetment</em></figcaption>
-  </figure>
-</div>
 
 <div style={{display: 'flex', justifyContent: 'center', alignItems: 'flex-start', gap: '20px', flexWrap: 'wrap', margin: '1.5rem 0'}}>
   <figure style={{margin: 0, textAlign: 'center'}}>
     <img
       src="/cliff-erosion/img/image4.png"
       alt="An image of a seawall"
-      style={{height: '280px', width: 'auto', borderRadius: '8px'}}
+      style={{height: '300px', width: 'auto', borderRadius: '8px'}}
     />
     <figcaption><em>Seawall</em></figcaption>
   </figure>
@@ -180,7 +149,7 @@ Coastal armoring means building barriers that shield cliffs from waves. The main
     <img
       src="/cliff-erosion/img/image10.png"
       alt="An image of riprap"
-      style={{height: '280px', width: 'auto', borderRadius: '8px'}}
+      style={{height: '300px', width: 'auto', borderRadius: '8px'}}
     />
     <figcaption><em>Riprap and revetment</em></figcaption>
   </figure>
