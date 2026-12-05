@@ -83,7 +83,7 @@ The danger reaches past the oceanfront apartments. People gather at the bluff ed
     />
   </div>
   <figcaption style={{marginTop: '8px'}}>
-    <em>The 2024 balcony collapse</em>
+    <em>Isla Vista Balcony Collapses</em>
   </figcaption>
 </figure>
 
