@@ -139,6 +139,22 @@ Coastal armoring means building barriers that shield cliffs from waves. The main
 <sub><em>Seawall</em></sub>
 ![An image of a riprap](/img/image10.png)
 
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="/img/image4.png" alt="An image of a seawall" width="350" />
+      <br />
+      <em>Seawall</em>
+    </td>
+    <td align="center">
+      <img src="/img/image10.png" alt="An image of riprap" width="350" />
+      <br />
+      <em>Riprap and revetment</em>
+    </td>
+  </tr>
+</table>
+
 Armoring could slow wave undercutting at some Del Playa properties. It would do nothing, though, about rain soaking into the upper bluff or water building up on top of the mudstone. It is also expensive to build and maintain, and seawalls are rarely removed once they are in place. When they wear out, they are usually strengthened or replaced, which commits a community to them for good [11,16]. While sloped structures take up more beach space, seawalls can make it more difficult or even impossible to access the beach [6,16].
 
 Armoring also changes how the coast looks. The people who see a seawall most are beachgoers below, not the owners up on the bluff, and attempts to color-match walls to the cliffs have not always worked. For a campus that draws students partly with its coastline, that cost is real. A continuous seawall could protect some private properties while the wider community pays the price. It would also face coastal development review and environmental requirements, and Section 30235 of the Coastal Act allows shoreline protection only in specific cases, such as protecting qualifying existing structures with designs that offset impacts on local sand supply [6].
