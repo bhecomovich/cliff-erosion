@@ -5,7 +5,7 @@ import Layout from '@theme/Layout';
 import styles from './index.module.css';
 import Admonition from '@theme/Admonition';
  
-const PAPER_URL = '/paper/zombie';
+const PAPER_URL = '/paper/bluffs';
  
 const takeaways = [
   'Del Playa’s bluffs face erosion risks. Waves and rainwater weaken the bluff, and El Niño conditions increase the severity of the problem.',
