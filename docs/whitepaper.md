@@ -33,6 +33,25 @@ Most coastal communities keep homes set back from the cliff edge or protect them
 ![A picture of a balcony falling over the edge of a cliff](/img/image5.png)
 ![A picture from a partially collapsed balcony](/img/image6.png)
 
+
+<figure style={{margin: '1.5rem 0', textAlign: 'center'}}>
+  <div style={{display: 'flex', justifyContent: 'center', alignItems: 'flex-start', gap: '20px', flexWrap: 'wrap'}}>
+    <img
+      src="/cliff-erosion/img/image5.png"
+      alt="A picture of a balcony falling over the edge of a cliff"
+      style={{height: '350px', width: 'auto'}}
+    />
+    <img
+      src="/cliff-erosion/img/image6.png"
+      alt="A picture from a partially collapsed balcony"
+      style={{height: '350px', width: 'auto'}}
+    />
+  </div>
+  <figcaption style={{marginTop: '8px'}}>
+    <em>The 2024 balcony collapse</em>
+  </figcaption>
+</figure>
+
 ### Geology of the Isla Vista Bluffs
 The Isla Vista bluffs are made of two very different layers, and each one fails in its own way.
 
