@@ -30,21 +30,18 @@ Our paper analyzes what makes the Del Playa bluffs fail, weighs possible solutio
 
 Most coastal communities keep homes set back from the cliff edge or protect them with large-scale engineering. Del Playa Drive has neither. Its oceanfront lots were developed before modern coastal hazard mapping, so multi-story student apartments now sit directly on top of unstable marine terraces. Collapses on the bluffs are hard to predict. Storms make them more likely, but they also happen in years without El Niño [1]. To see why, it helps to start with what the bluffs are made of.
 
-![A picture of a balcony falling over the edge of a cliff](/img/image5.png)
-![A picture from a partially collapsed balcony](/img/image6.png)
-
 
 <figure style={{margin: '1.5rem 0', textAlign: 'center'}}>
   <div style={{display: 'flex', justifyContent: 'center', alignItems: 'flex-start', gap: '20px', flexWrap: 'wrap'}}>
     <img
       src="/cliff-erosion/img/image5.png"
       alt="A picture of a balcony falling over the edge of a cliff"
-      style={{height: '350px', width: 'auto'}}
+      style={{height: '350px', width: 'auto', borderRadius: '8px'}}
     />
     <img
       src="/cliff-erosion/img/image6.png"
       alt="A picture from a partially collapsed balcony"
-      style={{height: '350px', width: 'auto'}}
+      style={{height: '350px', width: 'auto', borderRadius: '8px'}}
     />
   </div>
   <figcaption style={{marginTop: '8px'}}>
