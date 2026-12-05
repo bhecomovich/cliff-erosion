@@ -17,7 +17,7 @@ const sidebars = {
   tutorialSidebar: [
     {
       type: 'doc',
-      id: 'zombie',
+      id: 'bluffs',
       label: 'Reducing Bluff Erosion Risk Along Del Playa Drive',
       className: 'sidebar-paper-title',
     },
