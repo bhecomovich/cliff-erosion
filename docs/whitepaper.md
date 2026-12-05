@@ -136,6 +136,7 @@ The hardest open question is who pays. Before rolling out evacuation plans, the 
 Coastal armoring means building barriers that shield cliffs from waves. The main types are seawalls, riprap, and revetments. Seawalls are mostly vertical and sit at the base of the bluff, while riprap and revetments are sloped rock structures that absorb wave energy. As of 2005, about 10% of California's coast was armored [11]. They are typically found in more populated areas and much of it built after buildings were already threatened [14]. 
 
 ![An image of a seawall](/img/image4.png)
+<sub><em>Seawall</em></sub>
 ![An image of a riprap](/img/image10.png)
 
 Armoring could slow wave undercutting at some Del Playa properties. It would do nothing, though, about rain soaking into the upper bluff or water building up on top of the mudstone. It is also expensive to build and maintain, and seawalls are rarely removed once they are in place. When they wear out, they are usually strengthened or replaced, which commits a community to them for good [11,16]. While sloped structures take up more beach space, seawalls can make it more difficult or even impossible to access the beach [6,16].
