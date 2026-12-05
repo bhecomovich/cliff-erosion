@@ -37,6 +37,17 @@ The lower layer is bedrock of the Sisquoc Formation, laid down in the late Mioce
 
 On top of the Sisquoc sits a cap of late Pleistocene marine terrace deposits, roughly 5 to 10 feet thick. This layer is composed of loose, poorly sorted sand and silt with some weakly cemented gravel. It has almost no cohesion, so it washes away easily and can be hollowed out from the inside by water moving through it. Rain soaks into the sand quickly, but the mudstone underneath lets very little through. Water collects where the two layers meet, pressure builds, and the sand above can slump. Every property is different, but this two-layer setup is why the bluffs can fail at the bottom, at the top, or both.
 
+<figure style={{margin: '1.5rem 0', textAlign: 'center'}}>
+  <img
+    src="/cliff-erosion/img/epochs.png"
+    alt="A timeline of epochs"
+    style={{maxWidth: '500px', width: '100%', height: 'auto', borderRadius: '8px'}}
+  />
+  <figcaption style={{marginTop: '8px'}}>
+    <em>Timeline of geological epochs</em>
+  </figcaption>
+</figure>
+
 ### How Bluff Failure Occurs
 Three processes drive erosion along Del Playa Drive:
 - **Marine undercutting.** Waves hit the base of the bluff, pull out sediment, and pry at cracks in the rock. As the base retreats, the material above loses its support and falls.
