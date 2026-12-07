@@ -43,8 +43,6 @@ Our paper analyzes what makes the Del Playa bluffs fail, weighs possible solutio
   </figcaption>
 </figure>
 
-![A picture of a "Welcome to Isla Vista" sign](/img/image11.png)
-![A picture of the bluffs with supporting columns holding up a deck](/img/image9.png)
 
 
 ## The Problem {#problem}
