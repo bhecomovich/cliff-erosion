@@ -49,7 +49,7 @@ Our paper analyzes what makes the Del Playa bluffs fail, weighs possible solutio
 
 Most coastal communities keep homes set back from the cliff edge or protect them with large-scale engineering. Del Playa Drive has neither. Its oceanfront lots were developed before modern coastal hazard mapping, so multi-story student apartments now sit directly on top of unstable marine terraces. Collapses on the bluffs are hard to predict. Storms make them more likely, but they also happen in years without El Niño [1]. To see why, it helps to start with what the bluffs are made of.
 
-### Geology of the Isla Vista Bluffs
+### Geology of the Isla Vista Bluffs {#geology}
 The Isla Vista bluffs are made of two very different layers, and each one fails in its own way.
 
 The lower layer is bedrock of the Sisquoc Formation, laid down in the late Miocene to early Pliocene. It is a soft, poorly cemented mix of diatomaceous mudstone, siltstone, and clay [21]. Folding in the Santa Barbara fold belt has left it heavily fractured, and its bedding planes dip toward the sea, giving the rock built-in planes of weakness that slope toward the water. Waves work into these cracks and carve a notch at the base. Once enough of the base is gone, blocks above it slide or drop into the surf.	
@@ -67,7 +67,7 @@ On top of the Sisquoc sits a cap of late Pleistocene marine terrace deposits, ro
   </figcaption>
 </figure>
 
-### How Bluff Failure Occurs
+### How Bluff Failure Occurs {#how}
 Three processes drive erosion along Del Playa Drive:
 - **Marine undercutting.** Waves hit the base of the bluff, pull out sediment, and pry at cracks in the rock. As the base retreats, the material above loses its support and falls.
 - **Rainfall infiltration and slumping.** Rain seeps into the terrace sand and collects on top of the mudstone. The trapped water pushes the sand grains apart and weakens the upper layer until it slides.
@@ -75,14 +75,14 @@ Three processes drive erosion along Del Playa Drive:
 
 These processes often occur together. For example, a bluff already undercut by waves is more at risk when a long storm has soaked the ground above it. Therefore, a solution strategy has to include multiple solutions to combat all three erosion processes. A seawall alone can't stop every kind of failure, so drainage also has to be considered in a solution plan.
 
-### Why This Winter Matters
+### Why This Winter Matters {#winter}
 El Niño turns these everyday processes into a much bigger threat. During an El Niño, warm water spreads across the Pacific toward North America. Warmer water expands, raising local sea levels so that even normal tides carry waves higher up the bluff. El Niño winters also tend to steer atmospheric river storms toward California, bringing long, heavy rains that soak the terrace sand, while winter swells from the west and northwest pound the base of the cliffs. The result is a bluff attacked from below by surf and from above by water, often in the same week.
 
 That is the forecast for this winter. In its November 12, 2026 outlook, NOAA's Climate Prediction Center put the chance of strong to very strong El Niño conditions lasting through January–March 2027 at more than 79% [12]. Isla Vista has been here before. During the 1997–98 El Niño, the strongest on record at the time, the community debated building a seawall to hold the bluffs back [1]. Today, about 30 of the roughly 80 bluff-top properties have already been cut back [13], and most of the people living on the edge are students who were not even alive during that last major event.
 
 El Niño won't decide exactly which section of bluff fails or when. But it raises the odds across the whole winter, which means the first steps in this paper are needed in the next few months, not the next few years.
 
-### Public Safety and Housing Impacts
+### Public Safety and Housing Impacts {#safety}
 Bluff erosion is a safety problem and a housing problem at the same time. The February 2024 collapse showed how one small failure can push dozens of people out of their homes overnight [2]. Evacuated students miss class and work and have to find transportation and a place to sleep. This is especially challenging for students without savings or family nearby. And tenants have almost no say over drainage upkeep, engineering reviews, or repairs to the buildings they live in.
 
 The danger reaches past the oceanfront apartments. People gather at the bluff edge, and beachgoers sit right below the cliffs. Because collapses happen without warning, a cliff that looks solid can give people a false sense of safety. Additionally, those who aren’t residents of Isla Vista may not be aware of the threats the bluffs pose. Poorly marked edges add an additional fall risk, especially at night.
@@ -134,7 +134,7 @@ No single agency owns this problem. The County handles local building safety and
 
 We recommend a phased approach. The first four steps cost relatively less money and can begin right away this winter. The last two are longer-term decisions that should be made on a property by property basis.
 
-### Drainage Improvements
+### Drainage Improvements {#drainage}
 Improving management of storm water is one of the few things homeowners can do directly and affordably. According to the NOAA, water runoff from storms that flows over the top of a bluff can cause erosion to the top and face of the bluff, which causes instability [9]. In Isla Vista, rain that soaks into the terrace sand also raises the chance of slumping.
 
 The storm drain system in Isla Vista brings street runoff directly to the base of the bluffs, avoiding the erosion caused by water draining over the edge, so owners and residents should make sure that water is getting directed to the street and away from the cliff edge. This involves checking for leaks or clogs in gutters, downspouts, and drains. Gutters should be cleaned regularly, especially before the rainy season. Tenants should know how to report drainage problems to their landlords so they can get fixed quickly.
@@ -161,7 +161,7 @@ A national consumer estimate puts the installation of a new yard drainage system
 Drainage won't stop wave erosion, and it can't guarantee that any one property is safe. But it is cheap, it fits into maintenance and monitoring that already happens, and it doesn't require waiting for an emergency or a major construction project.
 
 
-### Add a Drainage Review to Bluff Monitoring
+### Add a Drainage Review to Bluff Monitoring {#review}
 Instead of creating a new inspection program, the County should use the 20-foot stage it already has to catch problems early. During the fall bluff measurements, owners of monitored properties would fill out a standard drainage checklist noting where drains empty, what maintenance was done, and any visible damage, with photos. The County could use these records to decide which properties need a professional assessment and then follow up to confirm repairs.
 
 The review should look at where foundations, balconies, and decks sit relative to the edge, along with signs of recent erosion, concentrated runoff, and past failures. When it finds a problem, the County should set a deadline for a professional assessment and any needed repairs. Decisions about closures or building changes should rest on site-specific evaluations, and a building outside a distance threshold shouldn't be treated as safe if other evidence says otherwise.
@@ -170,14 +170,14 @@ The County should also set up targeted follow-up after storms. This matters most
 
 Owners may push back on new costs and paperwork. To keep the burden low, the County can start with a simple checklist for properties already being monitored and save full professional evaluations for sites where problems turn up. Building on the current system also lets the County test whether the change works before expanding it. We propose having the revised process ready for the Spring 2027 bluff measurements.
 
-### Help Residents Recognize and Report Hazards
+### Help Residents Recognize and Report Hazards {#report}
 Our survey points to a simple fix: make it easy to find out what's dangerous and who to tell. The County already runs an Isla Vista Coastal Bluffs information page [18]. We recommend turning it into an easy-to-find safety hub with current closures, a short storm preparedness guide, and a way to report erosion, damaged fencing, drainage problems, and other non-emergency hazards. The page should make clear what counts as an emergency, and remind people never to walk up to an unstable edge or the base of a failing bluff to take a look. Reports about private property would go to County staff, hazards at district parks would go to the Isla Vista Recreation and Parks District, and tracking how fast reports are handled would show whether the system works.
 
 Because new students arrive every fall, the information has to reach them every fall. UCSB and property owners should hand out a one-page guide at move-in and again before the rainy season. It should explain El Niño in plain language, describe how rain-driven slumping differs from wave erosion, point students to local weather alerts, list warning signs like new cracks or broken fencing, and give reporting and evacuation information. Signs at bluff-top parks and beach access points could include a QR code linking to the County page. Repeating our survey after the guide goes out would show whether students can now name the right place to report a hazard.
 
 Physical warnings still matter. Owners should inspect and maintain bluff-edge fencing as County rules require [8]. The Parks District should review signs and barriers at its bluff-top parks, including Camino Pescadero, Window to the Sea, and Rottappel [10]. Signs should make the danger obvious without closing off areas that are still safe to use. They won't hold the bluff up, but they keep people away from known hazards and help prevent falls.
 
-### Prepare Residents for Temporary Closures and Evacuations
+### Prepare Residents for Temporary Closures and Evacuations {#prepare}
 Even with better maintenance and monitoring, some collapses will still come without warning. Isla Vista needs a plan for the moment a building, or part of one, suddenly becomes unsafe, and that plan should exist before the emergency does.
 
 Owners of exposed buildings should give tenants written information at move-in: emergency contacts, how they'll be notified, and where to find temporary housing. Each building should have one contact person for updates after an evacuation. Owners and the County should work with UCSB to line up transportation and emergency lodging referrals for displaced students.
@@ -186,7 +186,7 @@ The response should fit the size of the problem. A closed balcony may only need 
 
 The hardest open question is who pays. Before rolling out evacuation plans, the County should sit down with owners, tenant representatives, and UCSB to settle who covers temporary lodging, transportation, and communication. The plan should say what help is available, how to get it, and which obligations already exist versus which would be new. Working this out ahead of time keeps displaced residents from scrambling in the middle of a crisis.
 
-### Evaluate Coastal Armoring Where Appropriate
+### Evaluate Coastal Armoring Where Appropriate {#armoring}
 Coastal armoring means building barriers that shield cliffs from waves. The main types are seawalls, riprap, and revetments. Seawalls are mostly vertical and sit at the base of the bluff, while riprap and revetments are sloped rock structures that absorb wave energy. As of 2005, about 10% of California's coast was armored [11]. They are typically found in more populated areas and much of it built after buildings were already threatened [14]. 
 
 
@@ -216,7 +216,7 @@ Armoring also changes how the coast looks. The people who see a seawall most are
 
 Before any armoring project moves forward, the County should require a property-specific study, coordinated with the Coastal Commission. It should show whether wave undercutting is actually a major cause of instability at that site, estimate construction and lifetime maintenance costs, and weigh the expected protection against effects on the environment, beach access, and sand movement. Armoring may make sense where buildings face serious wave erosion, but committing to a walled shoreline before that study could lock the community into long-term costs. Drainage, monitoring, and tenant protection should move ahead in the meantime.
 
-### Plan for Structural Cutbacks and Managed Retreat
+### Plan for Structural Cutbacks and Managed Retreat {#retreat}
 As erosion continues, some buildings will get harder to protect. Cutbacks remove or shrink the most exposed parts of a building, such as balconies and decks, and with roughly 30 of 80 bluff-top properties already cut back [13], they are a familiar tool on Del Playa.
 
 Managed retreat goes a step further: planning to move or remove buildings from areas that can't be protected for the long haul. It lets the coast behave naturally and lowers future risk, but it is hard to pull off on Del Playa. Most of these buildings are privately owned and house UCSB students. Removing them without a plan for replacement housing would worsen the housing shortage and push costs onto tenants who have little say in coastal decisions.
