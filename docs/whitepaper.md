@@ -19,8 +19,29 @@ description: "A white paper outlining the problem with cliff erosion and an anal
 
 The bluffs along Del Playa Drive are one of Isla Vista’s defining features and are slowly falling into the ocean. In February 2024, a bluff collapse damaged an apartment balcony, forcing 45 people to evacuate their home [2]. While the risk of collapses is exacerbated by rain, the collapses are still unpredictable and they pose a great threat to those living on Del Playa and in the Isla Vista community. To make matters worse, this year’s winter storm further raises the stakes. El Niño conditions are predicted to be severe this winter, which means higher seas, bigger surf, and heavier rain hitting a bluff that already fails in ordinary years.
 
+<figure style={{margin: '1.5rem 0', textAlign: 'center'}}>
+  <img
+    src="/cliff-erosion/img/image9.png"
+    alt="A picture of the bluffs with supporting columns holding up a deck"
+    style={{maxWidth: '500px', width: '100%', height: 'auto', borderRadius: '8px'}}
+  />
+  <figcaption style={{marginTop: '8px'}}>
+    <em>View of Isla Vista Bluffs from the Beach</em>
+  </figcaption>
+</figure>
+
 Our paper analyzes what makes the Del Playa bluffs fail, weighs possible solutions, and proposes a plan that Isla Vista can start this winter. We explore drainage improvements, stronger bluff monitoring, hazard reporting and education, evacuation planning, coastal armoring, and managed retreat, drawing on the geology of the bluffs, current County rules, coastal management research, and our survey of University of California, Santa Barbara (UCSB) students. Since no single fix addresses both waves at the base and water soaking in from above, our plan works in phases. Before and during this El Niño winter, owners should fix drainage, the County should add a drainage review once buildings are within 20 feet of the edge, and students should learn how to report hazards and what to do if they have to evacuate. Over the longer term, the County should decide property by property whether armoring, cutbacks, or managed retreat makes sense. Together, these steps target the causes of bluff failure while protecting the people who live on and around the bluffs.
 
+<figure style={{margin: '1.5rem 0', textAlign: 'center'}}>
+  <img
+    src="/cliff-erosion/img/image11.png"
+    alt="A picture of a "Welcome to Isla Vista" sign"
+    style={{maxWidth: '500px', width: '100%', height: 'auto', borderRadius: '8px'}}
+  />
+  <figcaption style={{marginTop: '8px'}}>
+    <em></em>
+  </figcaption>
+</figure>
 
 ![A picture of a "Welcome to Isla Vista" sign](/img/image11.png)
 ![A picture of the bluffs with supporting columns holding up a deck](/img/image9.png)
