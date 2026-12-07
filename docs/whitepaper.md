@@ -143,8 +143,6 @@ Ed St. George is an owner of multiple properties along Del Playa, and keeps his 
 
 A national consumer estimate puts the installation of a new yard drainage system at $2,200 to $6,800 [5], but most properties already have some sort of drainage, and only need upkeep and repairs. Owners can handle upkeep and simple fixes on their own and contract out larger repairs. Owners farther from the edge should keep up with drainage too, since runoff can damage the bluff even if it is outside the County's monitoring line.
 
-![An image of a clean gutter](/img/image3.png)
-
 <figure style={{margin: '1.5rem 0', textAlign: 'center'}}>
   <img
     src="/cliff-erosion/img/image3.png"
