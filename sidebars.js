@@ -30,10 +30,9 @@ const sidebars = {
     {type: 'link', label: 'Introduction', href: `${PAPER}#intro`},
     {type: 'category',
      label: 'The Problem',
-     collapsed: false,
-     href: `${PAPER}#problem`,
+     collapsed: true,
      items: [
-       //{type: 'link', label: 'The Problem', href: `${PAPER}#problem`},
+       {type: 'link', label: 'The Problem', href: `${PAPER}#problem`},
        {type: 'link', label: 'Geology of the Isla Vista Bluffs', href: `${PAPER}#geology`},
        {type: 'link', label: 'How Bluff Failure Occurs', href: `${PAPER}#how`},
        {type: 'link', label: 'Why This Winter Matters', href: `${PAPER}#winter`},
