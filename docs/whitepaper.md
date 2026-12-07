@@ -145,6 +145,17 @@ A national consumer estimate puts the installation of a new yard drainage system
 
 ![An image of a clean gutter](/img/image3.png)
 
+<figure style={{margin: '1.5rem 0', textAlign: 'center'}}>
+  <img
+    src="/cliff-erosion/img/image3.png"
+    alt="An image of a clean gutter"
+    style={{maxWidth: '500px', width: '100%', height: 'auto', borderRadius: '8px'}}
+  />
+  <figcaption style={{marginTop: '8px'}}>
+    <em>Image of clean gutters</em>
+  </figcaption>
+</figure>
+
 **Regional comparison: Puget Sound, Washington.** Prolonged rain in the winter of 1996–1997 set off widespread shallow landslides in the Puget Lowland [15]. Bluff retreat there also depends on waves, geology, and beach characteristics [3]. The setting differs from Isla Vista, but the lesson carries over: water coming from the land side matters as much as the waves.
 
 **Case study: Del Mar, California.** In January 2021, regional transportation agencies finished a $5.8 million stabilization phase on the Del Mar bluffs that included a bluff-top drainage channel, upgraded runoff infrastructure, and structural supports [17]. The work took about seven months and was paid for with federal, state, and local money. Del Mar protects a railway, not apartments, so costs here would differ. Still, it shows drainage treated as a core part of bluff protection, built alongside structural work rather than added as an afterthought.
