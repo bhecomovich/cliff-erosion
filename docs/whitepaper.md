@@ -35,7 +35,7 @@ Our paper analyzes what makes the Del Playa bluffs fail, weighs possible solutio
 <figure style={{margin: '1.5rem 0', textAlign: 'center'}}>
   <img
     src="/cliff-erosion/img/image11.png"
-    alt="A picture of a "Welcome to Isla Vista" sign"
+    alt="A picture of a Welcome to Isla Vista sign"
     style={{maxWidth: '500px', width: '100%', height: 'auto', borderRadius: '8px'}}
   />
   <figcaption style={{marginTop: '8px'}}>
