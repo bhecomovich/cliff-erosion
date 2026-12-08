@@ -250,20 +250,53 @@ Planning should start before displacement is unavoidable, beginning with an inve
 
 
 ## Implementation Roadmap {#roadmap}
-The County's Planning and Development Department should lead a working group with property owners, UCSB, the Parks District, and tenant representatives. The roadmap below splits the work into immediate prevention and education, policy changes, and longer-term adaptation. Timelines and completion measures are proposed targets, not existing commitments.
 
-| Category and action | Lead and partners | Proposed timing | Measure of completion |
-| :---: | :---: | :---: | :---: |
-| Prevention: inspect drainage and correct defects | Property owners; County oversight | Before each rainy season | All monitored properties submit checks; repairs documented |
-| Public safety: expand reporting page, signage and education | County; UCSB; Parks District; owners | Before winter storms | Guide distributed; signage checked; reporting knowledge reassessed |
-| Tenant protection: building evacuation plans | Owners; County; UCSB | At move-in; review annually | Plans distributed; contacts confirmed |
-| Policy: add drainage review to monitoring | County; property owners | Spring 2027 | Checklist adopted; follow-up process established |
-| Storm response: targeted follow-up inspections | County; qualified professionals | After major storms as warranted | Priority sites reviewed; hazards addressed |
-| Coastal engineering: assess armoring and cutbacks | County; owners; Coastal Commission | Within 1–2 years | Priority property-level alternatives assessed |
-| Adaptation: develop retreat and housing strategy | County; coastal agencies; owners; tenant representatives | Within 2–3 years | Feasibility, funding, and housing options defined |
-| Accountability: publish annual progress record | County | Annually | Inspection, repair, closure, and displacement records reviewed |
+The County's Planning and Development Department should lead a working group with property owners, UCSB, the Parks District, and tenant representatives. The roadmap below moves from low-cost steps this winter to longer-term decisions. Timelines and completion measures are proposed targets, not existing commitments.
 
-Each year, the County should publish a short progress record covering drainage checks, response times for reported hazards, repairs, evacuation plans, closures, and displaced residents. These numbers should be read alongside storm severity, since a harsh winter can cause more failures even when prevention is improving. 
+### Phase 1: This winter
+*Low-cost steps before and during El Niño storms*
+
+- **Prevention: Check and fix drainage**
+  - **Who:** Property owners, with County oversight
+  - **Done when:** Gutters and drains are cleared, runoff goes to the street, and repairs are recorded
+- **Public safety: Improve the reporting page, signs, and student guide**
+  - **Who:** County, UCSB, Parks District, owners
+  - **Done when:** The guide is handed out, park signs are checked, and the reporting page is live
+- **Tenant protection: Make evacuation plans for each building**
+  - **Who:** Owners, County, UCSB, tenant representatives
+  - **Done when:** Each building has a plan and a contact person, and there is agreement on who pays for lodging and transportation
+- **Storm response: Re-inspect the riskiest sites after big storms**
+  - **Who:** County and qualified professionals
+  - **Done when:** Each flagged site has a staff lead and a follow-up date, and stays open until fixed
+
+### Phase 2: Spring 2027
+*Build drainage into the existing system*
+
+- **Policy: Add a drainage checklist to the 20-foot bluff monitoring**
+  - **Who:** County, property owners
+  - **Done when:** The checklist is adopted in time for spring measurements, with deadlines for assessments and repairs
+
+### Phase 3: Within 1–2 years
+*Property-by-property engineering decisions*
+
+- **Coastal engineering: Study armoring and cutbacks for high-risk properties**
+  - **Who:** County, owners, Coastal Commission
+  - **Done when:** Site studies are finished before any seawall, riprap, or revetment is approved
+
+### Phase 4: Within 2–3 years
+*Plan ahead so retreat isn't an emergency*
+
+- **Adaptation: Plan for managed retreat and replacement housing**
+  - **Who:** County, coastal agencies, owners, tenant representatives
+  - **Done when:** At-risk housing is listed, options are compared for each property, and funding sources are identified
+
+### Every year
+
+- **Before each rainy season:** Owners complete drainage checks
+- **At move-in:** Students get the guide and their building's evacuation plan
+- **After the guide goes out:** Repeat the student survey to see if students know how to report hazards
+- **Annually:** The County publishes a progress report on drainage checks, hazard response times, repairs, closures, and displaced residents. These numbers should be read alongside storm severity, since a harsh winter can cause more failures even when prevention is improving.
+
 
 ## Conclusion {#conclusion}
 The bluffs in Isla Vista face multiple forms of erosion that pose a danger to the community, especially with the El Niño storms this winter. Ocean waves attack the base of the bluffs, while rainfall weakens the loose upper terrace. While erosion cannot be stopped entirely, property owners and residents can reduce the risk by keeping drainage systems maintained to direct rainwater away from the cliff edge. Additionally, the County should improve public awareness and reporting systems so residents can recognize and report hazards. Preparing tenants for possible evacuations, including providing information about transportation and temporary housing, can also reduce the disruption when a collapse or closure does occur.
