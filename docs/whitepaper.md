@@ -117,6 +117,28 @@ What students didn't know was what to do about it. Only one of the 33 knew who t
 ![Figure 3: Student Concern about Bluff Safety and Rain/Weather Effects](/img/image1.png)
 ![Figure 4: Student observation of bluff erosion, collapse, or closures](/img/image2.png)
 
+<figure style={{margin: '1.5rem 0', textAlign: 'center'}}>
+  <img
+    src="/cliff-erosion/img/bluff-reporting-.png"
+    alt="A chart on bluff reporting knowledge"
+    style={{maxWidth: '500px', width: '100%', height: 'auto', borderRadius: '8px'}}
+  />
+  <figcaption style={{marginTop: '8px'}}>
+    <em>Surveyed Student Knowledge of Bluff Hazard Reporting</em>
+  </figcaption>
+</figure>
+
+<figure style={{margin: '1.5rem 0', textAlign: 'center'}}>
+  <img
+    src="/cliff-erosion/img/student-observation.png"
+    alt="A chart on student observation of bluff change"
+    style={{maxWidth: '500px', width: '100%', height: 'auto', borderRadius: '8px'}}
+  />
+  <figcaption style={{marginTop: '8px'}}>
+    <em>Surveyed Student observation of changes to bluffs</em>
+  </figcaption>
+</figure>
+
 ## Current Policy and Opportunities for Improvement {#policy}
 Santa Barbara County's August 2024 Isla Vista Bluff Policy tracks buildings as erosion brings them closer to the edge, calling for geotechnical studies and stepping up its response at set distances [4]. The table below shows these thresholds alongside the additions we propose.
 
