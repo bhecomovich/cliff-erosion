@@ -121,6 +121,25 @@ To see how this risk looks from the ground, we surveyed 33 UCSB students about h
   </figcaption>
 </figure>
 
+<div style={{display: 'flex', justifyContent: 'center', alignItems: 'flex-start', gap: '20px', flexWrap: 'wrap', margin: '1.5rem 0'}}>
+  <figure style={{margin: 0, textAlign: 'center'}}>
+    <img
+      src="/cliff-erosion/img/chart1.png"
+      alt="Student Concern"
+      style={{height: '300px', width: 'auto', borderRadius: '8px'}}
+    />
+    <figcaption><em>Student concern regarding bluff safety and weather effects from survey</em></figcaption>
+  </figure>
+  <figure style={{margin: 0, textAlign: 'center'}}>
+    <img
+      src="/cliff-erosion/img/bluff-reporting-.png"
+      alt="A chart on bluff reporting knowledge"
+      style={{height: '300px', width: 'auto', borderRadius: '8px'}}
+    />
+    <figcaption><em>Surveyed Student Knowledge of Bluff Hazard Reporting</em></figcaption>
+  </figure>
+</div>
+
 What students didn't know was what to do about it. Only one of the 33 knew who to contact about dangerous bluff conditions. That gap matters especially in Isla Vista because the population turns over every year. Each fall brings new residents who are unaware of past collapses, don't know the history of their building, and have no idea who to call when they spot a new crack or a broken fence. Our sample is small and can't speak for every resident, but the pattern is clear: students are paying attention to the bluffs, and no one has shown them how to act on what they see. In a winter where greater rainfall is expected, it’s important that everyone knows how to report unsafe bluff conditions in order to keep students and residents safe.
 
 <figure style={{margin: '1.5rem 0', textAlign: 'center'}}>
