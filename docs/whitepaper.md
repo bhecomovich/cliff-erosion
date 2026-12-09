@@ -184,8 +184,6 @@ A national consumer estimate puts the installation of a new yard drainage system
 
 **Regional comparison: Puget Sound, Washington.** Prolonged rain in the winter of 1996–1997 set off widespread shallow landslides in the Puget Lowland [15]. Bluff retreat there also depends on waves, geology, and beach characteristics [3]. The setting differs from Isla Vista, but the lesson carries over: water coming from the land side matters as much as the waves.
 
-**Case study: Del Mar, California.** In January 2021, regional transportation agencies finished a $5.8 million stabilization phase on the Del Mar bluffs that included a bluff-top drainage channel, upgraded runoff infrastructure, and structural supports [17]. The work took about seven months and was paid for with federal, state, and local money. Del Mar protects a railway, not apartments, so costs here would differ. Still, it shows drainage treated as a core part of bluff protection, built alongside structural work rather than added as an afterthought.
-
 :::info[Case study: Del Mar, California]
 In January 2021, regional transportation agencies finished a $5.8 million stabilization phase on the Del Mar bluffs that included a bluff-top drainage channel, upgraded runoff infrastructure, and structural supports [17]. The work took about seven months and was paid for with federal, state, and local money. Del Mar protects a railway, not apartments, so costs here would differ. Still, it shows drainage treated as a core part of bluff protection, built alongside structural work rather than added as an afterthought.
 :::
@@ -283,7 +281,16 @@ Because some erosion will continue to occur despite these precautions, the Count
 
 In the longer term, maintenance alone won’t be able to protect some properties, so adaptation is necessary. Coastal armoring would reduce undercutting at the base of the bluff, but doesn’t solve rainfall erosion in the upper cliffs and comes with its own environmental, accessibility, construction, and maintenance costs. Proposals for seawalls, riprap, or revetments should be evaluated on a property-by-property basis. Where armoring or continued maintenance becomes impractical, cutbacks and managed retreat should be considered, which involves planning for replacement housing, tenant protection, and funding. Having a plan in place allows for retreat to happen quickly, before it becomes an emergency.
 
-
+<figure style={{margin: '1.5rem 0', textAlign: 'center'}}>
+  <img
+    src="/cliff-erosion/img/bluffhouses.jpg"
+    alt="An image of houses on the bluff"
+    style={{maxWidth: '500px', width: '100%', height: 'auto', borderRadius: '8px'}}
+  />
+  <figcaption style={{marginTop: '8px'}}>
+    <em>Image of houses on the bluff</em>
+  </figcaption>
+</figure>
 
 ---
 
