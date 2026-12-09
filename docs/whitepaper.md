@@ -67,16 +67,6 @@ On top of the Sisquoc sits a cap of late Pleistocene marine terrace deposits, ro
   </figcaption>
 </figure>
 
-<figure style={{margin: '1.5rem 0', textAlign: 'center'}}>
-  <img
-    src="/cliff-erosion/img/epochs.png"
-    alt="A timeline of epochs"
-    style={{maxWidth: '500px', width: '100%', height: 'auto', borderRadius: '8px'}}
-  />
-  <figcaption style={{marginTop: '8px'}}>
-    <em>Timeline of geological epochs</em>
-  </figcaption>
-</figure>
 
 ### How Bluff Failure Occurs {#how}
 Three processes drive erosion along Del Playa Drive:
