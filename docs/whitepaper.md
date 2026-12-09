@@ -257,13 +257,6 @@ The County should look at two funding sources in particular. The California Coas
 Planning should start before displacement is unavoidable, beginning with an inventory of exposed housing and possible replacement options. That would let the County separate buildings where cutbacks can buy more years of safe occupancy from those where relocation needs serious planning.
 :::
 
-**Case study: Surfers Point, Ventura.** Ventura's managed retreat project shows that coastal infrastructure can be moved back while keeping the shoreline open to the public. The city identified a $16.2 million State Coastal Conservancy grant to fund its second phase [7]. Surfers Point is public land, not a row of private apartments, so Isla Vista would need its own approach to ownership, tenant protection, and replacement housing. Still, it shows that state money can support planned retreat.
-
-The County should look at two funding sources in particular. The California Coastal Commission's Local Coastal Program Local Assistance Grant Program has paid for vulnerability assessments, economic analyses, adaptation planning, and public outreach [19]. The State Coastal Conservancy offers grants through programs including Climate Ready and eligible Proposition 4 projects [20]. Staff should check current eligibility before applying for help with the adaptation study and public infrastructure. Neither program should be counted on for private building repairs or tenant relocation, so a separate study should estimate those costs and what owners and other partners could contribute.
-
-Planning should start before displacement is unavoidable, beginning with an inventory of exposed housing and possible replacement options. That would let the County separate buildings where cutbacks can buy more years of safe occupancy from those where relocation needs serious planning.
-
-
 
 
 ## Implementation Roadmap {#roadmap}
