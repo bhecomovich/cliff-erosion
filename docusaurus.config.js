@@ -3,7 +3,7 @@
 const config = {
   title: '107T Research Series',
   tagline: 'Papers on issues of interest to Isla Vista residents',
-  favicon: 'img/palm.svg',
+  favicon: 'img/bluffb.png',
 
   future: {},
 
