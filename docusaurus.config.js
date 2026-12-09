@@ -41,7 +41,7 @@ const config = {
   themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
-      image: 'img/palm.svg',
+      image: 'img/bluffb.png',
       colorMode: {
         defaultMode: 'light',
         respectPrefersColorScheme: true,
@@ -50,7 +50,7 @@ const config = {
         title: '107T White Paper Series',
         logo: {
           alt: 'Series mark',
-          src: 'img/palm.svg',
+          src: 'img/bluffb.png',
         },
         items: [
           {
