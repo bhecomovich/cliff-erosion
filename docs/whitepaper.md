@@ -257,57 +257,19 @@ The County should look at two funding sources in particular. The California Coas
 Planning should start before displacement is unavoidable, beginning with an inventory of exposed housing and possible replacement options. That would let the County separate buildings where cutbacks can buy more years of safe occupancy from those where relocation needs serious planning.
 :::
 
-
-
 ## Implementation Roadmap {#roadmap}
 
-The County's Planning and Development Department should lead a working group with property owners, UCSB, the Parks District, and tenant representatives. The roadmap below moves from low-cost steps this winter to longer-term decisions. Timelines and completion measures are proposed targets, not existing commitments.
+The County's Planning and Development Department should lead a working group with property owners, UCSB, the Parks District, and tenant representatives. In every phase, the County oversees the work: it sets standards, reviews progress, and keeps each item open until it's finished. The plan moves from low-cost steps this winter to longer-term decisions. Timelines and completion measures are proposed targets, not existing commitments.
 
-### Phase 1: This winter
-*Low-cost steps before and during El Niño storms*
+- **Prevention (this winter): Check and fix drainage.** Property owners do the work. Gutters and drains are cleared before every rainy season, runoff goes to the street, and repairs are recorded.
+- **Public safety (this winter): Improve the reporting page, signs, and student guide.** UCSB, the Parks District, and owners share the work. The reporting page is live, park signs are checked, the guide is handed out each fall, and a repeat survey shows whether students know how to report hazards.
+- **Tenant protection (this winter): Make evacuation plans for each building.** Owners, UCSB, and tenant representatives share the work. Each building has a plan and a contact person, tenants get the plan at move-in, and there is agreement on who pays for lodging and transportation.
+- **Storm response (this winter): Re-inspect the riskiest sites after big storms.** County staff and qualified professionals do the inspections. Each flagged site has a staff lead and a follow-up date, and stays open until fixed.
+- **Policy (Spring 2027): Add a drainage checklist to the 20-foot bluff monitoring.** Owners of monitored properties complete it. The checklist is in use for spring measurements, with deadlines for assessments and repairs.
+- **Coastal engineering (1–2 years): Study armoring and cutbacks for high-risk properties.** Owners and the Coastal Commission take part. Site studies are finished before any seawall, riprap, or revetment is approved.
+- **Adaptation (2–3 years): Plan for managed retreat and replacement housing.** Coastal agencies, owners, and tenant representatives take part. At-risk housing is listed, options are compared for each property, and funding sources are identified.
 
-- **Prevention: Check and fix drainage**
-  - **Who:** Property owners, with County oversight
-  - **Done when:** Gutters and drains are cleared, runoff goes to the street, and repairs are recorded
-- **Public safety: Improve the reporting page, signs, and student guide**
-  - **Who:** County, UCSB, Parks District, owners
-  - **Done when:** The guide is handed out, park signs are checked, and the reporting page is live
-- **Tenant protection: Make evacuation plans for each building**
-  - **Who:** Owners, County, UCSB, tenant representatives
-  - **Done when:** Each building has a plan and a contact person, and there is agreement on who pays for lodging and transportation
-- **Storm response: Re-inspect the riskiest sites after big storms**
-  - **Who:** County and qualified professionals
-  - **Done when:** Each flagged site has a staff lead and a follow-up date, and stays open until fixed
-
-### Phase 2: Spring 2027
-*Build drainage into the existing system*
-
-- **Policy: Add a drainage checklist to the 20-foot bluff monitoring**
-  - **Who:** County, property owners
-  - **Done when:** The checklist is adopted in time for spring measurements, with deadlines for assessments and repairs
-
-### Phase 3: Within 1–2 years
-*Property-by-property engineering decisions*
-
-- **Coastal engineering: Study armoring and cutbacks for high-risk properties**
-  - **Who:** County, owners, Coastal Commission
-  - **Done when:** Site studies are finished before any seawall, riprap, or revetment is approved
-
-### Phase 4: Within 2–3 years
-*Plan ahead so retreat isn't an emergency*
-
-- **Adaptation: Plan for managed retreat and replacement housing**
-  - **Who:** County, coastal agencies, owners, tenant representatives
-  - **Done when:** At-risk housing is listed, options are compared for each property, and funding sources are identified
-
-### Every year
-
-- **Before each rainy season:** Owners complete drainage checks
-- **At move-in:** Students get the guide and their building's evacuation plan
-- **After the guide goes out:** Repeat the student survey to see if students know how to report hazards
-- **Annually:** The County publishes a progress report on drainage checks, hazard response times, repairs, closures, and displaced residents. These numbers should be read alongside storm severity, since a harsh winter can cause more failures even when prevention is improving.
-
-
+Each year, the County should publish a progress report on drainage checks, hazard response times, repairs, closures, and displaced residents. These numbers should be read alongside storm severity, since a harsh winter can cause more failures even when prevention is improving.
 ## Conclusion {#conclusion}
 The bluffs in Isla Vista face multiple forms of erosion that pose a danger to the community, especially with the El Niño storms this winter. Ocean waves attack the base of the bluffs, while rainfall weakens the loose upper terrace. While erosion cannot be stopped entirely, property owners and residents can reduce the risk by keeping drainage systems maintained to direct rainwater away from the cliff edge. Additionally, the County should improve public awareness and reporting systems so residents can recognize and report hazards. Preparing tenants for possible evacuations, including providing information about transportation and temporary housing, can also reduce the disruption when a collapse or closure does occur.
 
