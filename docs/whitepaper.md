@@ -110,17 +110,6 @@ The danger reaches past the oceanfront apartments. People gather at the bluff ed
 
 To see how this risk looks from the ground, we surveyed 33 UCSB students about how often they spend time near the bluffs and how they feel about erosion and El Niño. Most respondents said they were concerned about bluff erosion and about how El Niño could affect the cliffs this winter. That concern comes from what they have seen. More than half (57.6%, or 19 students) had noticed erosion, collapsed sections, or closures during their time at UCSB.
 
-<figure style={{margin: '1.5rem 0', textAlign: 'center'}}>
-  <img
-    src="/cliff-erosion/img/bluff-reporting-.png"
-    alt="A chart on bluff reporting knowledge"
-    style={{maxWidth: '500px', width: '100%', height: 'auto', borderRadius: '8px'}}
-  />
-  <figcaption style={{marginTop: '8px'}}>
-    <em>Surveyed Student Knowledge of Bluff Hazard Reporting</em>
-  </figcaption>
-</figure>
-
 <div style={{display: 'flex', justifyContent: 'center', alignItems: 'flex-start', gap: '20px', flexWrap: 'wrap', margin: '1.5rem 0'}}>
   <figure style={{margin: 0, textAlign: 'center'}}>
     <img
