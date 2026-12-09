@@ -52,9 +52,9 @@ Most coastal communities keep homes set back from the cliff edge or protect them
 ### Geology of the Isla Vista Bluffs {#geology}
 The Isla Vista bluffs are made of two very different layers, and each one fails in its own way.
 
-The lower layer is bedrock of the Sisquoc Formation, laid down in the late Miocene to early Pliocene. It is a soft, poorly cemented mix of diatomaceous mudstone, siltstone, and clay [21]. Folding in the Santa Barbara fold belt has left it heavily fractured, and its bedding planes dip toward the sea, giving the rock built-in planes of weakness that slope toward the water. Waves work into these cracks and carve a notch at the base. Once enough of the base is gone, blocks above it slide or drop into the surf.	
+The lower layer is soft bedrock, mostly laid down around 5 million years ago. It is a weak, crumbly mix of mudstone and clay [21]. Over time, movement in the earth has folded and cracked this rock, and its layers tilt toward the sea, giving it built-in weak spots that slope toward the water. Waves work into these cracks and carve a notch at the base. Once enough of the base is gone, blocks above it slide or drop into the surf.
 
-On top of the Sisquoc sits a cap of late Pleistocene marine terrace deposits, roughly 5 to 10 feet thick. This layer is composed of loose, poorly sorted sand and silt with some weakly cemented gravel. It has almost no cohesion, so it washes away easily and can be hollowed out from the inside by water moving through it. Rain soaks into the sand quickly, but the mudstone underneath lets very little through. Water collects where the two layers meet, pressure builds, and the sand above can slump. Every property is different, but this two-layer setup is why the bluffs can fail at the bottom, at the top, or both.
+On top of the bedrock sits a much younger cap of loose sand and silt, roughly 5 to 10 feet thick, left from an old beach that has since been lifted above the waves. It barely holds together, so it washes away easily and can be hollowed out from the inside by water moving through it. Rain soaks into the sand quickly, but the mudstone underneath lets very little through. Water collects where the two layers meet, pressure builds, and the sand above can slump. Every property is different, but this two-layer setup is why the bluffs can fail at the bottom, at the top, or both.
 
 <figure style={{margin: '1.5rem 0', textAlign: 'center'}}>
   <img
@@ -69,12 +69,14 @@ On top of the Sisquoc sits a cap of late Pleistocene marine terrace deposits, ro
 
 
 ### How Bluff Failure Occurs {#how}
-Three processes drive erosion along Del Playa Drive:
+Picture a sandcastle built at the edge of the tide. Each wave that reaches it scoops a little sand from the base, until the wall above is hanging over empty space. Now pour a bucket of water over the top. The water soaks in, makes the sand heavy, and loosens the grains, and the top slumps even though the waves never touched it. The Del Playa bluffs work the same way, only more slowly: the ocean eats away at the bottom while rainwater weakens the top. Runoff from roofs and pavement adds even more water from above. Together, three processes drive erosion along Del Playa Drive:
+
 - **Marine undercutting.** Waves hit the base of the bluff, pull out sediment, and pry at cracks in the rock. As the base retreats, the material above loses its support and falls.
-- **Rainfall infiltration and slumping.** Rain seeps into the terrace sand and collects on top of the mudstone. The trapped water pushes the sand grains apart and weakens the upper layer until it slides.
+- **Rainfall infiltration and slumping.** Rain seeps into the sandy upper layer and collects on top of the mudstone. The trapped water pushes the sand grains apart and weakens the upper layer until it slides.
 - **Surface runoff and concentrated drainage.** Water from roofs, pavement, and broken drains can run toward the bluff edge. When it all flows to one spot, it cuts into the face and sends even more water into the sand [9].
 
 These processes often occur together. For example, a bluff already undercut by waves is more at risk when a long storm has soaked the ground above it. Therefore, a solution strategy has to include multiple solutions to combat all three erosion processes. A seawall alone can't stop every kind of failure, so drainage also has to be considered in a solution plan.
+
 
 ### Why This Winter Matters {#winter}
 El Niño turns these everyday processes into a much bigger threat. During an El Niño, warm water spreads across the Pacific toward North America. Warmer water expands, raising local sea levels so that even normal tides carry waves higher up the bluff. El Niño winters also tend to steer atmospheric river storms toward California, bringing long, heavy rains that soak the terrace sand, while winter swells from the west and northwest pound the base of the cliffs. The result is a bluff attacked from below by surf and from above by water, often in the same week.
