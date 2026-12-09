@@ -58,6 +58,17 @@ On top of the Sisquoc sits a cap of late Pleistocene marine terrace deposits, ro
 
 <figure style={{margin: '1.5rem 0', textAlign: 'center'}}>
   <img
+    src="/cliff-erosion/img/bluffdiagram.jpeg"
+    alt="A diagram of bluff geology"
+    style={{maxWidth: '500px', width: '100%', height: 'auto', borderRadius: '8px'}}
+  />
+  <figcaption style={{marginTop: '8px'}}>
+    <em>Diagram of the bluff geology. This image depicts a bluff next to a lake but they have the same concept.</em>
+  </figcaption>
+</figure>
+
+<figure style={{margin: '1.5rem 0', textAlign: 'center'}}>
+  <img
     src="/cliff-erosion/img/epochs.png"
     alt="A timeline of epochs"
     style={{maxWidth: '500px', width: '100%', height: 'auto', borderRadius: '8px'}}
