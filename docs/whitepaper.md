@@ -17,7 +17,7 @@ description: "A white paper outlining the problem with cliff erosion and an anal
 
 ## Introduction {#intro}
 
-Isla Vista is a dense student and beach community next to UC Santa Barbara on the Santa Barbara Country coast. The town itself sits on a coastal terrace that ends sharply at the sandstone bluffs which sit above the beach. Del Playa Drive runs along the edge, with the apartments routinely housing ten people and above. Yet the bluffs these coveted homes sit on top of are eroding. Waves carve away the base of the cliff while rain seeps into the land above, causing the edge to creep closer to the students' homes each year. Many of the homes were constructed when the edge was much further away, and some now sit only a few feet from the drop. That erosion is already causing considerable harm. In February 2024, a bluff collapse damaged an apartment balcony, forcing 45 people to evacuate their home [2]. While the risk of collapses is exacerbated by rain, the collapses are still unpredictable and they pose a great threat to those living on Del Playa and in the Isla Vista community. To make matters worse, this year’s winter storm further raises the stakes. El Niño conditions are predicted to be severe this winter, which means higher seas, bigger surf, and heavier rain hitting a bluff that already fails in ordinary years. 
+The bluffs along Del Playa Drive are one of Isla Vista’s defining features and are slowly falling into the ocean. In February 2024, a bluff collapse damaged an apartment balcony, forcing 45 people to evacuate their home [2]. While the risk of collapses is exacerbated by rain, the collapses are still unpredictable and they pose a great threat to those living on Del Playa and in the Isla Vista community. To make matters worse, this year’s winter storm further raises the stakes. El Niño conditions are predicted to be severe this winter, which means higher seas, bigger surf, and heavier rain hitting a bluff that already fails in ordinary years. 
 
 <figure style={{margin: '1.5rem 0', textAlign: 'center'}}>
   <img
@@ -30,7 +30,7 @@ Isla Vista is a dense student and beach community next to UC Santa Barbara on th
   </figcaption>
 </figure>
 
-Our paper analyzes what makes the Del Playa bluffs fail, weighs possible solutions, and proposes a plan that Isla Vista can start this winter. We explore drainage improvements, stronger bluff monitoring, hazard reporting and education, evacuation planning, coastal armoring, and managed retreat, drawing on the geology of the bluffs, current County rules, coastal management research, and our survey of University of California, Santa Barbara (UCSB) students. Since no single fix addresses both waves at the base and water soaking in from above, our plan works in phases. Before and during this El Niño winter, owners should fix drainage, the County should add a drainage review once buildings are within 20 feet of the edge, and students should learn how to report hazards and what to do if they have to evacuate. Over the longer term, the County should decide property by property whether armoring, cutbacks, or managed retreat makes sense. Together, these steps target the causes of bluff failure while protecting the people who live on and around the bluffs.
+Isla Vista is a dense student and beach community located next to UC Santa Barbara on the Santa Barbara County coast. The town itself sits on a coastal terrace that ends sharply at the sandstone bluffs, which sit above the beach. Del Playa Drive runs along the edge, with the apartments routinely housing ten people and above. Yet the bluffs these coveted homes sit on top of are eroding. Waves carve away the base of the cliff while rain seeps into the land above, causing the edge to creep closer to the students' homes each year. Many of the homes were constructed when the edge was much further away, but some now sit only a few feet from the drop. 
 
 <figure style={{margin: '1.5rem 0', textAlign: 'center'}}>
   <img
@@ -42,6 +42,10 @@ Our paper analyzes what makes the Del Playa bluffs fail, weighs possible solutio
     <em></em>
   </figcaption>
 </figure>
+
+Our paper analyzes what makes the Del Playa bluffs fail, weighs possible solutions, and proposes a plan that Isla Vista can start this winter. We explore drainage improvements, stronger bluff monitoring, hazard reporting and education, evacuation planning, coastal armoring, and managed retreat, drawing on the geology of the bluffs, current County rules, coastal management research, and our survey of University of California, Santa Barbara (UCSB) students. Since no single fix addresses both waves at the base and water soaking in from above, our plan works in phases. Before and during this El Niño winter, owners should fix drainage, the County should add a drainage review once buildings are within 20 feet of the edge, and students should learn how to report hazards and what to do if they have to evacuate. Over the longer term, the County should decide property by property whether armoring, cutbacks, or managed retreat makes sense. Together, these steps target the causes of bluff failure while protecting the people who live on and around the bluffs.
+
+
 
 
 
