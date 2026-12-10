@@ -190,23 +190,12 @@ A national consumer estimate puts the installation of a new yard drainage system
 The Del Mar Bluff Stabilization Project started in 2003 and is a multi-phase project working to protect the railroad from erosion as well as seismic events [11]. In January 2021, regional transportation agencies finished a $5.8 million stabilization phase on the Del Mar bluffs that included a bluff-top drainage channel, upgraded runoff infrastructure, and structural supports [12]. The work took about seven months and was paid for with federal, state, and local money. The following phase was finished in the Fall of 2026 and included adding more retaining columns, drainage improvements, and erosion control measures. These drainage improvements included creating outlets that direct water to the beach to keep water from seeping into the ground [13]. Del Mar protects a railway, not apartments, so costs here would differ. Still, it shows drainage treated as a core part of bluff protection, built alongside structural work rather than added as an afterthought.
 :::
 
-<figure style={{margin: '1.5rem 0', textAlign: 'center'}}>
-  <img
-    src="/cliff-erosion/img/delmar.jpeg"
-    alt="Del Mar Bluff Project"
-    style={{maxWidth: '500px', width: '100%', height: 'auto', borderRadius: '8px'}}
-  />
-  <figcaption style={{marginTop: '8px'}}>
-    <em>An image showing work on the Del Mar Bluff Stabilization Project</em>
-  </figcaption>
-</figure>
-
 <div style={{display: 'flex', justifyContent: 'center', alignItems: 'flex-start', gap: '20px', flexWrap: 'wrap', margin: '1.5rem 0'}}>
   <figure style={{margin: 0, textAlign: 'center'}}>
     <img
       src="/cliff-erosion/img/train.webp"
       alt="train"
-      style={{height: '400px', width: 'auto', borderRadius: '8px'}}
+      style={{height: '300px', width: 'auto', borderRadius: '8px'}}
     />
     <figcaption><em>Del Mar Railroad</em></figcaption>
   </figure>
@@ -214,7 +203,7 @@ The Del Mar Bluff Stabilization Project started in 2003 and is a multi-phase pro
     <img
       src="/cliff-erosion/img/trainbuild.jpeg"
       alt="Del Mar Construction"
-      style={{height: '400px', width: 'auto', borderRadius: '8px'}}
+      style={{height: '300px', width: 'auto', borderRadius: '8px'}}
     />
     <figcaption style={{marginTop: '8px'}}>
     <em>Del Mar Bluff Project Construction</em>
@@ -260,7 +249,7 @@ Coastal armoring means building barriers that shield cliffs from waves. The main
     <img
       src="/cliff-erosion/img/image4.png"
       alt="An image of a seawall"
-      style={{height: '500px', width: 'auto', borderRadius: '8px'}}
+      style={{height: '400px', width: 'auto', borderRadius: '8px'}}
     />
     <figcaption><em>Seawall</em></figcaption>
   </figure>
@@ -268,7 +257,7 @@ Coastal armoring means building barriers that shield cliffs from waves. The main
     <img
       src="/cliff-erosion/img/image10.png"
       alt="An image of riprap"
-      style={{height: '500px', width: 'auto', borderRadius: '8px'}}
+      style={{height: '400px', width: 'auto', borderRadius: '8px'}}
     />
     <figcaption><em>Riprap and revetment</em></figcaption>
   </figure>
