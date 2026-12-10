@@ -39,7 +39,7 @@ Isla Vista is a dense student and beach community located next to UC Santa Barba
     style={{maxWidth: '500px', width: '100%', height: 'auto', borderRadius: '8px'}}
   />
   <figcaption style={{marginTop: '8px'}}>
-    <em></em>
+    <em>Welcome sign at the entrance of Isla Vista</em>
   </figcaption>
 </figure>
 
