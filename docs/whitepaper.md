@@ -201,6 +201,27 @@ The Del Mar Bluff Stabilization Project started in 2003 and is a multi-phase pro
   </figcaption>
 </figure>
 
+<div style={{display: 'flex', justifyContent: 'center', alignItems: 'flex-start', gap: '20px', flexWrap: 'wrap', margin: '1.5rem 0'}}>
+  <figure style={{margin: 0, textAlign: 'center'}}>
+    <img
+      src="/cliff-erosion/img/train.webp"
+      alt="train"
+      style={{height: '400px', width: 'auto', borderRadius: '8px'}}
+    />
+    <figcaption><em>Del Mar Railroad</em></figcaption>
+  </figure>
+  <figure style={{margin: 0, textAlign: 'center'}}>
+    <img
+      src="/cliff-erosion/img/trainbuild.jpeg"
+      alt="Del Mar Construction"
+      style={{height: '400px', width: 'auto', borderRadius: '8px'}}
+    />
+    <figcaption style={{marginTop: '8px'}}>
+    <em>Del Mar Bluff Project Construction</em>
+  </figcaption>
+  </figure>
+</div>
+
 
 Drainage won't stop wave erosion, and it can't guarantee that any one property is safe. But it is cheap, it fits into maintenance and monitoring that already happens, and it doesn't require waiting for an emergency or a major construction project.
 
