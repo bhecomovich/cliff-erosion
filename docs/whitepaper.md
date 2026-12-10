@@ -126,7 +126,7 @@ To see how this risk looks from the ground, we surveyed 33 UCSB students about h
     />
     <figcaption><em></em></figcaption>
   </figure>
-  <figure style={{margin: '1.5rem 0', textAlign: 'center'}}>
+  <figure style={{margin: 0, textAlign: 'center'}}>
     <img
       src="/cliff-erosion/img/student-observation.png"
       alt="A chart on student observation of bluff change"
