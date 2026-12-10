@@ -279,13 +279,19 @@ Planning should start before displacement is unavoidable, beginning with an inve
 
 The County's Planning and Development Department should lead a working group with property owners, UCSB, the Parks District, and tenant representatives. In every phase, the County oversees the work: it sets standards, reviews progress, and keeps each item open until it's finished. The plan moves from low-cost steps this winter to longer-term decisions. Timelines and completion measures are proposed targets, not existing commitments.
 
-- **Prevention (this winter): Check and fix drainage.** Property owners do the work. Gutters and drains are cleared before every rainy season, runoff goes to the street, and repairs are recorded.
-- **Public safety (this winter): Improve the reporting page, signs, and student guide.** UCSB, the Parks District, and owners share the work. The reporting page is live, park signs are checked, the guide is handed out each fall, and a repeat survey shows whether students know how to report hazards.
-- **Tenant protection (this winter): Make evacuation plans for each building.** Owners, UCSB, and tenant representatives share the work. Each building has a plan and a contact person, tenants get the plan at move-in, and there is agreement on who pays for lodging and transportation.
-- **Storm response (this winter): Re-inspect the riskiest sites after big storms.** County staff and qualified professionals do the inspections. Each flagged site has a staff lead and a follow-up date, and stays open until fixed.
-- **Policy (Spring 2027): Add a drainage checklist to the 20-foot bluff monitoring.** Owners of monitored properties complete it. The checklist is in use for spring measurements, with deadlines for assessments and repairs.
-- **Coastal engineering (1–2 years): Study armoring and cutbacks for high-risk properties.** Owners and the Coastal Commission take part. Site studies are finished before any seawall, riprap, or revetment is approved.
-- **Adaptation (2–3 years): Plan for managed retreat and replacement housing.** Coastal agencies, owners, and tenant representatives take part. At-risk housing is listed, options are compared for each property, and funding sources are identified.
+### This Winter:
+- **Prevention: Check and fix drainage.** Property owners do the work. Gutters and drains are cleared before every rainy season, runoff goes to the street, and repairs are recorded.
+- **Public safety: Improve the reporting page, signs, and student guide.** UCSB, the Parks District, and owners share the work. The reporting page is live, park signs are checked, the guide is handed out each fall, and a repeat survey shows whether students know how to report hazards.
+- **Tenant protection: Make evacuation plans for each building.** Owners, UCSB, and tenant representatives share the work. Each building has a plan and a contact person, tenants get the plan at move-in, and there is agreement on who pays for lodging and transportation.
+- **Storm response: Re-inspect the riskiest sites after big storms.** County staff and qualified professionals do the inspections. Each flagged site has a staff lead and a follow-up date, and stays open until fixed.
+
+### Next Year:
+- **Policy: Add a drainage checklist to the 20-foot bluff monitoring.** Owners of monitored properties complete it. The checklist is in use for spring measurements, with deadlines for assessments and repairs.
+
+### Long Term:
+These items take more time and planning. It's best to be proactive and consider implementing them in the future.
+- **Coastal engineering: Study armoring and cutbacks for high-risk properties.** Owners and the Coastal Commission take part. Site studies are finished before any seawall, riprap, or revetment is approved.
+- **Adaptation: Plan for managed retreat and replacement housing.** Coastal agencies, owners, and tenant representatives take part. At-risk housing is listed, options are compared for each property, and funding sources are identified.
 
 Each year, the County should publish a progress report on drainage checks, hazard response times, repairs, closures, and displaced residents. These numbers should be read alongside storm severity, since a harsh winter can cause more failures even when prevention is improving.
 ## Conclusion {#conclusion}
