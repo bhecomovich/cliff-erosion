@@ -126,19 +126,7 @@ To see how this risk looks from the ground, we surveyed 33 UCSB students about h
     />
     <figcaption><em></em></figcaption>
   </figure>
-  <figure style={{margin: 0, textAlign: 'center'}}>
-    <img
-      src="/cliff-erosion/img/bluff-reporting-.png"
-      alt="A chart on bluff reporting knowledge"
-      style={{height: '300px', width: 'auto', borderRadius: '8px'}}
-    />
-    <figcaption><em></em></figcaption>
-  </figure>
-</div>
-
-What students didn't know was what to do about it. Only one of the 33 knew who to contact about dangerous bluff conditions. That gap matters especially in Isla Vista because the population turns over every year. Each fall brings new residents who are unaware of past collapses, don't know the history of their building, and have no idea who to call when they spot a new crack or a broken fence. Our sample is small and can't speak for every resident, but the pattern is clear: students are paying attention to the bluffs, and no one has shown them how to act on what they see. In a winter where greater rainfall is expected, it’s important that everyone knows how to report unsafe bluff conditions in order to keep students and residents safe.
-
-<figure style={{margin: '1.5rem 0', textAlign: 'center'}}>
+  <figure style={{margin: '1.5rem 0', textAlign: 'center'}}>
   <img
     src="/cliff-erosion/img/student-observation.png"
     alt="A chart on student observation of bluff change"
@@ -147,7 +135,19 @@ What students didn't know was what to do about it. Only one of the 33 knew who t
   <figcaption style={{marginTop: '8px'}}>
     <em></em>
   </figcaption>
-</figure>
+  </figure>
+</div>
+
+What students didn't know was what to do about it. Only one of the 33 knew who to contact about dangerous bluff conditions. That gap matters especially in Isla Vista because the population turns over every year. Each fall brings new residents who are unaware of past collapses, don't know the history of their building, and have no idea who to call when they spot a new crack or a broken fence. Our sample is small and can't speak for every resident, but the pattern is clear: students are paying attention to the bluffs, and no one has shown them how to act on what they see. In a winter where greater rainfall is expected, it’s important that everyone knows how to report unsafe bluff conditions in order to keep students and residents safe.
+
+ <figure style={{margin: 0, textAlign: 'center'}}>
+    <img
+      src="/cliff-erosion/img/bluff-reporting-.png"
+      alt="A chart on bluff reporting knowledge"
+      style={{height: '300px', width: 'auto', borderRadius: '8px'}}
+    />
+    <figcaption><em></em></figcaption>
+  </figure>
 
 ## Current Policy and Opportunities for Improvement {#policy}
 Santa Barbara County's August 2024 Isla Vista Bluff Policy tracks buildings as erosion brings them closer to the edge, calling for geotechnical studies and stepping up its response at set distances [7]. The table below shows these thresholds alongside the additions we propose.
