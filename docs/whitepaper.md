@@ -186,6 +186,18 @@ A national consumer estimate puts the installation of a new yard drainage system
 The Del Mar Bluff Stabilization Project started in 2003 and is a multi-phase project working to protect the railroad from erosion as well as seismic events [23]. In January 2021, regional transportation agencies finished a $5.8 million stabilization phase on the Del Mar bluffs that included a bluff-top drainage channel, upgraded runoff infrastructure, and structural supports [17]. The work took about seven months and was paid for with federal, state, and local money. The following phase was finished in the Fall of 2026 and included adding more retaining columns, drainage improvements, and erosion control measures. These drainage improvements included creating outlets that direct water to the beach to keep water from seeping into the ground [22]. Del Mar protects a railway, not apartments, so costs here would differ. Still, it shows drainage treated as a core part of bluff protection, built alongside structural work rather than added as an afterthought.
 :::
 
+<figure style={{margin: '1.5rem 0', textAlign: 'center'}}>
+  <img
+    src="/cliff-erosion/img/delmar.jpeg"
+    alt="Del Mar Bluff Project"
+    style={{maxWidth: '500px', width: '100%', height: 'auto', borderRadius: '8px'}}
+  />
+  <figcaption style={{marginTop: '8px'}}>
+    <em>An image showing work on the Del Mar Bluff Stabilization Project</em>
+  </figcaption>
+</figure>
+
+
 Drainage won't stop wave erosion, and it can't guarantee that any one property is safe. But it is cheap, it fits into maintenance and monitoring that already happens, and it doesn't require waiting for an emergency or a major construction project.
 
 
