@@ -167,10 +167,6 @@ Improving management of storm water is one of the few things homeowners can do d
 
 The storm drain system in Isla Vista brings street runoff directly to the base of the bluffs, avoiding the erosion caused by water draining over the edge, so owners and residents should make sure that water is getting directed to the street and away from the cliff edge. This involves checking for leaks or clogs in gutters, downspouts, and drains. Gutters should be cleaned regularly, especially before the rainy season. Tenants should know how to report drainage problems to their landlords so they can get fixed quickly.
 
-Ed St. George is an owner of multiple properties along Del Playa, and keeps his gutters clear to ensure runoff is directed to the street instead of down the bluff or into the ground [1]. Basic upkeep like this minimizes erosion without requiring a large project.
-
-A national consumer estimate puts the installation of a new yard drainage system at $2,200 to $6,800 [5], but most properties already have some sort of drainage, and only need upkeep and repairs. Owners can handle upkeep and simple fixes on their own and contract out larger repairs. Owners farther from the edge should keep up with drainage too, since runoff can damage the bluff even if it is outside the County's monitoring line.
-
 <figure style={{margin: '1.5rem 0', textAlign: 'center'}}>
   <img
     src="/cliff-erosion/img/image3.png"
@@ -182,7 +178,9 @@ A national consumer estimate puts the installation of a new yard drainage system
   </figcaption>
 </figure>
 
-**Regional comparison: Puget Sound, Washington.** Prolonged rain in the winter of 1996–1997 set off widespread shallow landslides in the Puget Lowland [15]. Bluff retreat there also depends on waves, geology, and beach characteristics [3]. The setting differs from Isla Vista, but the lesson carries over: water coming from the land side matters as much as the waves.
+Ed St. George is an owner of multiple properties along Del Playa, and keeps his gutters clear to ensure runoff is directed to the street instead of down the bluff or into the ground [1]. Basic upkeep like this minimizes erosion without requiring a large project.
+
+A national consumer estimate puts the installation of a new yard drainage system at $2,200 to $6,800 [5], but most properties already have some sort of drainage, and only need upkeep and repairs. Owners can handle upkeep and simple fixes on their own and contract out larger repairs. Owners farther from the edge should keep up with drainage too, since runoff can damage the bluff even if it is outside the County's monitoring line.
 
 :::info[Case study: Del Mar, California]
 The Del Mar Bluff Stabilization Project started in 2003 and is a multi-phase project working to protect the railroad from erosion as well as seismic events [23]. In January 2021, regional transportation agencies finished a $5.8 million stabilization phase on the Del Mar bluffs that included a bluff-top drainage channel, upgraded runoff infrastructure, and structural supports [17]. The work took about seven months and was paid for with federal, state, and local money. The following phase was finished in the Fall of 2026 and included adding more retaining columns, drainage improvements, and erosion control measures. These drainage improvements included creating outlets that direct water to the beach to keep water from seeping into the ground [22]. Del Mar protects a railway, not apartments, so costs here would differ. Still, it shows drainage treated as a core part of bluff protection, built alongside structural work rather than added as an afterthought.
