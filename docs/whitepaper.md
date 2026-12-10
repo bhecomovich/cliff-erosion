@@ -239,7 +239,7 @@ Coastal armoring means building barriers that shield cliffs from waves. The main
     <img
       src="/cliff-erosion/img/image4.png"
       alt="An image of a seawall"
-      style={{height: '300px', width: 'auto', borderRadius: '8px'}}
+      style={{height: '500px', width: 'auto', borderRadius: '8px'}}
     />
     <figcaption><em>Seawall</em></figcaption>
   </figure>
@@ -247,7 +247,7 @@ Coastal armoring means building barriers that shield cliffs from waves. The main
     <img
       src="/cliff-erosion/img/image10.png"
       alt="An image of riprap"
-      style={{height: '300px', width: 'auto', borderRadius: '8px'}}
+      style={{height: '500px', width: 'auto', borderRadius: '8px'}}
     />
     <figcaption><em>Riprap and revetment</em></figcaption>
   </figure>
