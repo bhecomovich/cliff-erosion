@@ -185,7 +185,7 @@ A national consumer estimate puts the installation of a new yard drainage system
 **Regional comparison: Puget Sound, Washington.** Prolonged rain in the winter of 1996–1997 set off widespread shallow landslides in the Puget Lowland [15]. Bluff retreat there also depends on waves, geology, and beach characteristics [3]. The setting differs from Isla Vista, but the lesson carries over: water coming from the land side matters as much as the waves.
 
 :::info[Case study: Del Mar, California]
-In January 2021, regional transportation agencies finished a $5.8 million stabilization phase on the Del Mar bluffs that included a bluff-top drainage channel, upgraded runoff infrastructure, and structural supports [17]. The work took about seven months and was paid for with federal, state, and local money. Del Mar protects a railway, not apartments, so costs here would differ. Still, it shows drainage treated as a core part of bluff protection, built alongside structural work rather than added as an afterthought.
+The Del Mar Bluff Stabilization Project started in 2003 and is a multi-phase project working to protect the railroad from erosion [23]. In January 2021, regional transportation agencies finished a $5.8 million stabilization phase on the Del Mar bluffs that included a bluff-top drainage channel, upgraded runoff infrastructure, and structural supports [17]. The work took about seven months and was paid for with federal, state, and local money. The following phase was finished in the Fall of 2026 and included adding more retaining columns, drainage improvements, and erosion control measures. These drainage improvements included creating outlets that direct water to the beach to keep water from seeping into the ground [22]. Del Mar protects a railway, not apartments, so costs here would differ. Still, it shows drainage treated as a core part of bluff protection, built alongside structural work rather than added as an afterthought.
 :::
 
 Drainage won't stop wave erosion, and it can't guarantee that any one property is safe. But it is cheap, it fits into maintenance and monitoring that already happens, and it doesn't require waiting for an emergency or a major construction project.
@@ -339,5 +339,9 @@ In the longer term, maintenance alone won’t be able to protect some properties
 [20] California State Coastal Conservancy, "Grants." Accessed: Nov. 27, 2026. [Online]. Available: https://scc.ca.gov/grants/
 
 [21] A. G. Sylvester, "Isla Vista beach cliff erosion," UCSB Department of Geological Sciences, Santa Barbara, CA, USA, 1999–2002. [Online]. Available: https://sylvester.faculty.geol.ucsb.edu/UCSB_Beaches/IVCLIFFS/IVclifferosion3.html 
+
+[22] San Diego Association of Governments, "Del Mar Bluff Stabilization Phase 5 Fact Sheet." sandag.org. https://www.sandag.org/-/media/SANDAG/Documents/PDF/projects-and-programs/featured-projects/lossan-rail-improvements-del-mar-bluffs/del-mar-bluffs-stabilization/del-mar-bluffs-stabilization-phase-5-fact-sheet-2024-02-01.pdf (accessed Dec. 9, 2026)
+
+[23] San Diego Association of Governments, "Del Mar Bluffs Stabilization." sandag.org. https://www.sandag.org/projects-and-programs/featured-projects/lossan-corridor-improvements/del-mar-bluffs-stabilization (accessed Dec. 9, 2026)
 
 </div>
