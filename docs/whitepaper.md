@@ -127,12 +127,12 @@ To see how this risk looks from the ground, we surveyed 33 UCSB students about h
     <figcaption><em></em></figcaption>
   </figure>
   <figure style={{margin: '1.5rem 0', textAlign: 'center'}}>
-  <img
-    src="/cliff-erosion/img/student-observation.png"
-    alt="A chart on student observation of bluff change"
-    style={{maxWidth: '500px', width: '100%', height: 'auto', borderRadius: '8px'}}
-  />
-  <figcaption style={{marginTop: '8px'}}>
+    <img
+      src="/cliff-erosion/img/student-observation.png"
+      alt="A chart on student observation of bluff change"
+      style={{height: '300px', width: 'auto', borderRadius: '8px'}}
+    />
+    <figcaption style={{marginTop: '8px'}}>
     <em></em>
   </figcaption>
   </figure>
@@ -144,7 +144,7 @@ What students didn't know was what to do about it. Only one of the 33 knew who t
     <img
       src="/cliff-erosion/img/bluff-reporting-.png"
       alt="A chart on bluff reporting knowledge"
-      style={{height: '300px', width: 'auto', borderRadius: '8px'}}
+      style={{maxWidth: '500px', width: '100%', height: 'auto', borderRadius: '8px'}}
     />
     <figcaption><em></em></figcaption>
   </figure>
