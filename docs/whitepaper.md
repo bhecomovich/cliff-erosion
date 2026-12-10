@@ -23,7 +23,7 @@ The bluffs along Del Playa Drive are one of Isla Vista’s defining features and
   <img
     src="/cliff-erosion/img/image9.png"
     alt="A picture of the bluffs with supporting columns holding up a deck"
-    style={{maxWidth: '500px', width: '100%', height: 'auto', borderRadius: '8px'}}
+    style={{maxWidth: '700px', width: '100%', height: 'auto', borderRadius: '8px'}}
   />
   <figcaption style={{marginTop: '8px'}}>
     <em>View of Isla Vista Bluffs from the Beach</em>
@@ -175,7 +175,7 @@ The storm drain system in Isla Vista brings street runoff directly to the base o
   <img
     src="/cliff-erosion/img/image3.png"
     alt="An image of a clean gutter"
-    style={{maxWidth: '500px', width: '100%', height: 'auto', borderRadius: '8px'}}
+    style={{maxWidth: '700px', width: '100%', height: 'auto', borderRadius: '8px'}}
   />
   <figcaption style={{marginTop: '8px'}}>
     <em>Image of clean gutters</em>
@@ -256,7 +256,7 @@ Coastal armoring means building barriers that shield cliffs from waves. The main
 
 Armoring could slow wave undercutting at some Del Playa properties. It would do nothing, though, about rain soaking into the upper bluff or water building up on top of the mudstone. It is also expensive to build and maintain, and seawalls are rarely removed once they are in place. When they wear out, they are usually strengthened or replaced, which commits a community to them for good. While sloped structures take up more beach space, seawalls can make it more difficult or even impossible to access the beach [16].
 
-Armoring also changes how the coast looks. The people who see a seawall most are beachgoers below, not the owners up on the bluff, and attempts to color-match walls to the cliffs have not always worked. For a campus that draws students partly with its coastline, that cost is real. A continuous seawall could protect some private properties while the wider community pays the price. It would also face coastal development review and environmental requirements, and Section 30235 of the Coastal Act allows shoreline protection only in specific cases, such as protecting qualifying existing structures with designs that offset impacts on local sand supply [8].
+Armoring also changes how the coast looks. The people who see a seawall most are beachgoers below, not the owners up on the bluff, and attempts to color-match walls to the cliffs have not always worked [16]. For a campus that draws students partly with its coastline, that cost is real. A continuous seawall could protect some private properties while the wider community pays the price. It would also face coastal development review and environmental requirements, and Section 30235 of the Coastal Act allows shoreline protection only in specific cases, such as protecting qualifying existing structures with designs that offset impacts on local sand supply [8].
 
 Before any armoring project moves forward, the County should require a property-specific study, coordinated with the Coastal Commission. It should show whether wave undercutting is actually a major cause of instability at that site, estimate construction and lifetime maintenance costs, and weigh the expected protection against effects on the environment, beach access, and sand movement. Armoring may make sense where buildings face serious wave erosion, but committing to a walled shoreline before that study could lock the community into long-term costs. Drainage, monitoring, and tenant protection should move ahead in the meantime.
 
@@ -307,7 +307,7 @@ In the longer term, maintenance alone won’t be able to protect some properties
   <img
     src="/cliff-erosion/img/bluffhouses.jpg"
     alt="An image of houses on the bluff"
-    style={{maxWidth: '500px', width: '100%', height: 'auto', borderRadius: '8px'}}
+    style={{maxWidth: '700px', width: '100%', height: 'auto', borderRadius: '8px'}}
   />
   <figcaption style={{marginTop: '8px'}}>
     <em>Image of houses on the bluff</em>
