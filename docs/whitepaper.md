@@ -124,7 +124,7 @@ To see how this risk looks from the ground, we surveyed 33 UCSB students about h
       alt="Student Concern"
       style={{height: '300px', width: 'auto', borderRadius: '8px'}}
     />
-    <figcaption><em>Student concern regarding bluff safety and weather effects from survey</em></figcaption>
+    <figcaption><em></em></figcaption>
   </figure>
   <figure style={{margin: 0, textAlign: 'center'}}>
     <img
@@ -132,7 +132,7 @@ To see how this risk looks from the ground, we surveyed 33 UCSB students about h
       alt="A chart on bluff reporting knowledge"
       style={{height: '300px', width: 'auto', borderRadius: '8px'}}
     />
-    <figcaption><em>Surveyed Student Knowledge of Bluff Hazard Reporting</em></figcaption>
+    <figcaption><em></em></figcaption>
   </figure>
 </div>
 
@@ -145,7 +145,7 @@ What students didn't know was what to do about it. Only one of the 33 knew who t
     style={{maxWidth: '500px', width: '100%', height: 'auto', borderRadius: '8px'}}
   />
   <figcaption style={{marginTop: '8px'}}>
-    <em>Surveyed Student observation of changes to bluffs</em>
+    <em></em>
   </figcaption>
 </figure>
 
